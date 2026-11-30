@@ -246,6 +246,23 @@ def build(src, dest, title, credit, start, end, fill, focus, text_pos, cam=None)
     return length
 
 
+def clip_key(link):
+    """The part of a clip link that names the clip, whatever form the link has."""
+    return str(link).split("?")[0].rstrip("/").split("/")[-1]
+
+
+def already_used(link):
+    """The note that already used this source clip, or None."""
+    key = clip_key(link)
+    if not key or not NOTES.is_dir():
+        return None
+    for note in sorted(NOTES.glob("*.md")):
+        for line in note.read_text(encoding="utf-8").splitlines():
+            if line.startswith("source:") and key in line:
+                return note
+    return None
+
+
 def write_note(dest, args, title, length):
     """A note per video, so Obsidian shows what exists and what has been posted."""
     NOTES.mkdir(parents=True, exist_ok=True)
@@ -308,7 +325,17 @@ def main():
     parser.add_argument("--source", help="original link, for the note, when using --file")
     parser.add_argument("--name", help="file name for the result (defaults to streamer + title)")
     parser.add_argument("--no-note", action="store_true", help="do not write an Obsidian note")
+    parser.add_argument("--allow-reuse", action="store_true",
+                        help="make the clip even if its source was used before (tests only)")
     args = parser.parse_args()
+
+    # Never make the same source clip twice: it would be posted twice.
+    origin = args.source or args.url
+    if origin and not args.no_note and not args.allow_reuse:
+        used = already_used(origin)
+        if used:
+            sys.exit(f"STOP: this source clip was already used ({used.name}). "
+                     "Pick a different clip; do not make this one again.")
 
     title = args.title if args.keep_case else args.title.upper()
     name = slugify(args.name or f"{args.streamer} {args.title}")

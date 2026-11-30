@@ -12,6 +12,8 @@ run can ask "what goes up next, and when?" and record the result.
   python3 tools/queue.py skip NOTE REASON          take a clip out of the queue
   python3 tools/queue.py today                     how many are posted or scheduled for today, by streamer
   python3 tools/queue.py plan                      how many more clips the day being filled still needs
+  python3 tools/queue.py used LINK [LINK ...]      say for each clip link whether it is free, already used or already rejected
+  python3 tools/queue.py reject LINK REASON        remember a clip that failed the screening, so it is not looked at again
 """
 import datetime
 import json
@@ -22,6 +24,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 NOTES = ROOT / "Videos"
 LOG = ROOT / "Log.md"
+REJECTED = ROOT / "rejected.txt"
 
 DAILY_LIMIT = 20
 # Streamers posted every day, and how many of each (the user's plan, 2026-11-29).
@@ -33,6 +36,27 @@ SLOTS = ["08:30", "09:15", "10:00", "10:45", "11:30", "12:15", "13:00", "13:45",
          "14:30", "15:15", "16:00", "16:45", "17:30", "18:15", "19:00", "19:45",
          "20:30", "21:15", "22:00", "22:45"]
 LEAD_MINUTES = 25   # TikTok needs a scheduled time at least 15 minutes ahead
+
+
+def clip_key(link):
+    """The part of a clip link that names the clip, whatever form the link has."""
+    return str(link).split("?")[0].rstrip("/").split("/")[-1]
+
+
+def used_by(link):
+    """Where this clip was used or rejected before, or an empty string."""
+    key = clip_key(link)
+    if not key:
+        return ""
+    for path in sorted(NOTES.glob("*.md")):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line.startswith("source:") and key in line:
+                return path.name
+    if REJECTED.exists():
+        for line in REJECTED.read_text(encoding="utf-8").splitlines():
+            if key in line:
+                return "rejected before: " + line.split("|")[-1].strip()
+    return ""
 
 
 def read_note(path):
@@ -242,6 +266,16 @@ def main():
         set_fields(path, {"status": "skipped", "skip_reason": f'"{reason}"'})
         add_to_log(f"- Skipped ({clip['streamer']}): {clip['on_screen_text']}. Reason: {reason}")
         print("skipped")
+    elif command == "used" and len(sys.argv) >= 3:
+        for link in sys.argv[2:]:
+            hit = used_by(link)
+            print(("USED  " + link + "  <- " + hit) if hit else ("free  " + link))
+    elif command == "reject" and len(sys.argv) >= 4:
+        link, reason = sys.argv[2], " ".join(sys.argv[3].split())
+        if not used_by(link):
+            with REJECTED.open("a", encoding="utf-8") as handle:
+                handle.write(f"{now:%Y-%m-%d} | {link} | {reason}\n")
+        print("remembered")
     else:
         sys.exit(__doc__)
 
