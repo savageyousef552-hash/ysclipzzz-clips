@@ -30,7 +30,8 @@ DAILY_LIMIT = 20
 # Streamers posted every day, and how many of each (the user's plan, 2026-11-29).
 CAPS = {"N3on": 6, "Jynxzi": 6, "IShowSpeed": 4}
 OTHER_CAP = 3       # at most this many a day from any one other streamer
-OTHER_TOTAL = 4     # all other streamers together (Rakai, Clover Boys, trending), per day
+OTHER_TOTAL = 10    # all other streamers together, per day: they fill what the three above
+                    # cannot (the user's instruction on 2026-11-30); it was 4 before
 # The 20 posting times of a day, 45 minutes apart.
 SLOTS = ["08:30", "09:15", "10:00", "10:45", "11:30", "12:15", "13:00", "13:45",
          "14:30", "15:15", "16:00", "16:45", "17:30", "18:15", "19:00", "19:45",
@@ -247,10 +248,13 @@ def main():
         have = counts_for(day)
         for clip in waiting():
             have[clip["streamer"]] = have.get(clip["streamer"], 0) + 1
-        need = {name: max(0, cap - have.get(name, 0)) for name, cap in CAPS.items()}
+        left = max(0, DAILY_LIMIT - sum(have.values()))
+        need = {name: min(left, max(0, cap - have.get(name, 0))) for name, cap in CAPS.items()}
         others = sum(n for name, n in have.items() if name not in CAPS)
-        need["others (Rakai, Clover Boys, trending)"] = max(0, OTHER_TOTAL - others)
-        print(json.dumps({"day_being_filled": day.isoformat(), "still_needed": need,
+        need["others (Kai Cenat, Lacy, Marlon and their group, Rakai, Clover Boys, trending)"] = \
+            min(left, max(0, OTHER_TOTAL - others))
+        print(json.dumps({"day_being_filled": day.isoformat(), "slots_left_that_day": left,
+                          "still_needed": need,
                           "have_posted_scheduled_or_waiting": have,
                           "max_per_other_streamer": OTHER_CAP}, ensure_ascii=False, indent=2))
     elif command == "scheduled" and len(sys.argv) >= 5:
