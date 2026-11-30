@@ -36,6 +36,8 @@ def text_font(size):
     fonts = Path("/usr/share/fonts")
     candidates = sorted((HERE / "fonts").glob("*.[ot]tf"))
     if fonts.is_dir():
+        # Inter Display is the tighter cut made for big text, closest to the Mac.
+        candidates += sorted(fonts.rglob("InterDisplay-SemiBold.[ot]tf"))
         candidates += sorted(fonts.rglob("Inter-SemiBold.[ot]tf"))
         candidates += sorted(fonts.rglob("Inter*Variable*.ttf"))
     candidates += [
@@ -138,12 +140,18 @@ class Caption:
             total += self.font.getlength(piece) if kind == "text" else piece.width + gap * 2
         return total
 
-    def wrap(self, text, limit):
-        """Greedy word wrap by measured width, the way TikTok's text tool wraps."""
+    def wrap(self, text, limit, hard_limit):
+        """Greedy word wrap by measured width, the way TikTok's text tool wraps.
+
+        An emoji never drops to a line of its own: it stays with the words
+        before it as long as the line still fits on the canvas (hard_limit).
+        """
         lines, current = [], ""
         for word in text.split():
             candidate = word if not current else current + " " + word
-            if not current or self.width(candidate) <= limit:
+            only_emoji = bool(current) and not EMOJI.sub("", word)
+            if (not current or self.width(candidate) <= limit
+                    or (only_emoji and self.width(candidate) <= hard_limit)):
                 current = candidate
             else:
                 lines.append(current)
@@ -154,9 +162,9 @@ class Caption:
 
     def draw(self, text, canvas_w, limit):
         size = self.size
-        lines = self.wrap(text, limit)
         pitch = round(size * 1.32)
         pad_x = round(size * 0.42)
+        lines = self.wrap(text, limit, canvas_w - pad_x * 2 - 8)
         radius = round(size * 0.30)
         margin = 4
         canvas_h = len(lines) * pitch + margin * 2
