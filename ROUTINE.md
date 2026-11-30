@@ -31,7 +31,9 @@ If `jynxzi-opening-kill.mp4` or `clips/jynxzi-ragequit.mp4` are tracked on `main
 
 Call Buffer `list_posts` once with `organizationId`, `channelIds` = the TikTok channel, `status` = `["scheduled"]`, `first` = 20. Count the posts: S. Buffer's free plan holds 10 scheduled posts at a time, so this run may schedule at most `10 - S` clips, and never more than 6. If that is 0, log it, do section 6, and stop.
 
-Make clips in this order of priority: N3on, Jynxzi, IShowSpeed, then others. Stop screening after about 25 candidates even if you are short. Never reuse a source clip: `grep -h "^source:" Videos/*.md` lists every source already used.
+Make clips in this order of priority: N3on, Jynxzi, IShowSpeed, then others. Stop screening after about 25 candidates even if you are short.
+
+NEVER make a clip from a source that was used before: it would be posted twice. Before you download anything, give every candidate link to `python3 tools/queue.py used "<link>" "<link>" ...`. It prints `free` or `USED` for each one. Screen only the links it calls `free`. Do not judge this by eye or with your own grep: on 2026-11-30 a run did that and two clips that were already posted got scheduled again. `make_clip.py` also refuses a used source and stops with `STOP: this source clip was already used`; if you see that, drop the clip.
 
 ## 2. Find fresh candidates
 Use clips from the last 24 hours. Only if a streamer has no usable clip in the last 24 hours, go back up to 3 days and say so in `Log.md`. Nothing older.
@@ -50,6 +52,7 @@ Use clips from the last 24 hours. Only if a streamer has no usable clip in the l
 - If the clip is fine but a chat box shows rude or sexual chat lines, hide that box before making the clip, then check the result: `ffmpeg -y -v error -i IN -vf "delogo=x=X:y=Y:w=W:h=H" -c:v libx264 -preset fast -crf 16 -c:a copy OUT` (the box must stay at least 1 pixel inside the frame). If the box shows slurs or racist lines and you cannot hide all of it, reject.
 - Kick IRL streamers (N3on, Clavicular) need extra care: clips are often 30 to 180 seconds, have no burned-in captions, and the content is edgy. Keep only clips where what happens is clear from the picture alone and passes every rule above.
 - Rakai has been reported to be a teenager and may be under 18. Use only harmless, funny clips of him: nothing embarrassing, sexual, violent, or about fights or bans.
+- Every time you reject a candidate, remember it so later runs do not look at it again: `python3 tools/queue.py reject "<link>" "<short reason>"` (it goes into `rejected.txt`, and `queue.py used` then reports it as used).
 - If a streamer does not have enough passing clips, queue fewer and say so in `Log.md`.
 
 ## 4. Make each kept clip
@@ -88,7 +91,7 @@ A message like "push negotiation failed" is harmless if the push still goes thro
 ## 6. Save
 Add a short entry to `Log.md` under a `## <today's date>` heading: what was made (streamer and on-screen text), how many candidates were rejected and the main reasons, anything that failed with its exact error, and the output of `queue.py plan`. Keep it short and plain. Then:
 ```
-git add Videos Log.md && git commit -qm "Cloud run: <N> clips scheduled" && git push origin HEAD:main
+git add Videos Log.md rejected.txt 2>/dev/null; git add Videos Log.md && git commit -qm "Cloud run: <N> clips scheduled" && git push origin HEAD:main
 ```
 Add nothing else to `main`: no mp4 files, nothing from `clips/` or `/tmp`.
 
