@@ -14,7 +14,7 @@ You are running the TikTok clip channel @ysclipzzz for its owner, unattended, in
 ## Facts
 - Buffer organization id `6b0d2c2c0b67ee108eddf062`. TikTok channel id `6b0d2cdf8541f09ecbf28d2c`.
 - Everything runs on Los Angeles time. Put `TZ=America/Los_Angeles` in front of every `python3 tools/...` command and every `date` command.
-- The owner's daily plan: 20 posts a day. 6 N3on, 6 Jynxzi, 4 IShowSpeed, 4 others (Rakai and the Clover Boys first, then whatever is trending). Clavicular only if a clip clearly passes. Clips must be fresh. Game clips must show the streamer's face cam as well as the gameplay.
+- The owner's daily plan: 20 posts a day. First choice: up to 6 N3on, 6 Jynxzi, 4 IShowSpeed. Whatever those three cannot fill goes to the owner's other picks, in this order: Kai Cenat, Lacy, Marlon and the rest of their group (StableRonaldo, JasonTheWeen, Silky); then Rakai and the Clover Boys; then whatever is trending. At most 3 a day from any one of these other streamers and at most 10 a day from all of them together. Clavicular only if a clip clearly passes. Clips must be fresh. Game clips must show the streamer's face cam as well as the gameplay.
 - Posting slots: 20 a day, 45 minutes apart, 8:30 AM to 10:45 PM. `tools/queue.py` knows them and hands out the next free one.
 - Every finished clip has a note in `Videos/`. The notes are the record of what was used and posted. `Log.md` is the diary.
 
@@ -31,7 +31,7 @@ If `jynxzi-opening-kill.mp4` or `clips/jynxzi-ragequit.mp4` are tracked on `main
 
 Call Buffer `list_posts` once with `organizationId`, `channelIds` = the TikTok channel, `status` = `["scheduled"]`, `first` = 20. Count the posts: S. Buffer's free plan holds 10 scheduled posts at a time, so this run may schedule at most `10 - S` clips, and never more than 6. If that is 0, log it, do section 6, and stop.
 
-Make clips in this order of priority: N3on, Jynxzi, IShowSpeed, then others. Stop screening after about 25 candidates even if you are short.
+Make clips in this order of priority: N3on, Jynxzi, IShowSpeed, then the other picks. Screen about 25 candidates in a run and split them: at most 12 on N3on, Jynxzi and IShowSpeed together, the rest on the other picks, so the other picks always get a look. (On 2026-11-30 two runs spent everything on the first three and rejected 42 of 47.) `queue.py plan` prints `slots_left_that_day`; never make more clips than that.
 
 NEVER make a clip from a source that was used before: it would be posted twice. Before you download anything, give every candidate link to `python3 tools/queue.py used "<link>" "<link>" ...`. It prints `free` or `USED` for each one. Screen only the links it calls `free`. Do not judge this by eye or with your own grep: on 2026-11-30 a run did that and two clips that were already posted got scheduled again. `make_clip.py` also refuses a used source and stops with `STOP: this source clip was already used`; if you see that, drop the clip.
 
@@ -39,8 +39,8 @@ NEVER make a clip from a source that was used before: it would be posted twice. 
 Use clips from the last 24 hours. Only if a streamer has no usable clip in the last 24 hours, go back up to 3 days and say so in `Log.md`. Nothing older.
 - Twitch: `yt-dlp --flat-playlist --playlist-end 20 --print "%(view_count)s | %(duration)ss | %(title)s | %(url)s" "https://www.twitch.tv/<channel>/clips?range=24hr"` (use `range=7d` and check dates only for the 3-day fallback).
 - Kick: `yt-dlp --flat-playlist --playlist-end 25 --print "%(view_count)s | %(duration)ss | %(upload_date)s | %(title)s | %(webpage_url)s" "https://kick.com/<channel>/clips?sort=view&range=day"` (check the date).
-- Channels: N3on is on Kick `n3on`. Jynxzi is on Twitch `jynxzi`. IShowSpeed is on Twitch `ishowspeed`. Rakai is on Twitch `2xrakai`. The Clover Boys are a streamer group led by Tylil (try Twitch `tylil`, and other members you can confirm). Clavicular is on Kick `clavicular`.
-- "Trending" means the most-viewed clips of the last 24 hours across big streamers. Roster for the "others" slots when Rakai and the Clover Boys do not fill them (Twitch): `kaicenat`, `caseoh_`, `xqc`, `stableronaldo`, `plaqueboymax`, `agent00`, `lacy`, `sketch`, `fanum`, `dukedennis`; (Kick): `adinross`. Skip channels that return nothing. At most 3 clips a day from any one of them.
+- Channels: N3on is on Kick `n3on`. Jynxzi is on Twitch `jynxzi`. IShowSpeed is on Twitch `ishowspeed`. The owner's other picks, all on Twitch: Kai Cenat `kaicenat`, Lacy `lacy`, Marlon `marlon`, and their group StableRonaldo `stableronaldo`, JasonTheWeen `jasontheween`, Silky `silky`. Rakai is on Twitch `2xrakai`. The Clover Boys are a streamer group led by Tylil (try Twitch `tylil`, and other members you can confirm). Clavicular is on Kick `clavicular`.
+- "Trending" means the most-viewed clips of the last 24 hours across big streamers. Roster for when the owner's picks, Rakai and the Clover Boys do not fill the other slots (Twitch): `caseoh_`, `xqc`, `plaqueboymax`, `agent00`, `sketch`, `fanum`, `dukedennis`; (Kick): `adinross`. Skip channels that return nothing. At most 3 clips a day from any one of them.
 - Skip titles that signal sexual content.
 
 ## 3. Screen each candidate
@@ -57,7 +57,7 @@ Use clips from the last 24 hours. Only if a streamer has no usable clip in the l
 
 ## 4. Make each kept clip
 `TZ=America/Los_Angeles python3 tools/make_clip.py --file clips/raw/<name>.mp4 --source "<clip url>" --streamer "<Streamer>" --title "<what visibly happens, ending in one emoji>" --caption "<short TikTok caption> (clip: <Streamer>)" --tags "<5 or 6 hashtags without #>" --name <streamer>-<short>`
-- Spell these exactly, because the queue counts by them: `N3on`, `Jynxzi`, `IShowSpeed`. Spell every other streamer the same way each time (`Rakai`, `Tylil`, `Kai Cenat`, `CaseOh`, `Clavicular`, `xQc`).
+- Spell these exactly, because the queue counts by them: `N3on`, `Jynxzi`, `IShowSpeed`. Spell every other streamer the same way each time (`Kai Cenat`, `Lacy`, `Marlon`, `StableRonaldo`, `JasonTheWeen`, `Silky`, `Rakai`, `Tylil`, `CaseOh`, `Clavicular`, `xQc`).
 - Game or screen clips with a face cam MUST use `--cam x,y,w,h` (the face cam box in the source, as fractions of the frame). It puts the face cam on top, the gameplay underneath and the caption on the line between. Boxes seen before, to be checked against a frame because layouts change: Jynxzi Rainbow Six `0,0.61,0.295,0.39`; Jynxzi chess `0.704,0.605,0.296,0.395`; IShowSpeed GTA `0,0.427,0.202,0.225`; CaseOh `0,0.127,0.21,0.275`. For others, pull a frame with a grid (`-vf "drawgrid=w=iw/20:h=ih/20:t=2:c=yellow@0.8"`), look at it, estimate, then check the result. Use `--focus` (0 left to 1 right) and `--fill` (up to 0.9) so the gameplay part shows the action and leaves out the small original cam box.
 - Clips that are just the streamer or an IRL camera use no `--cam`: the clip fills the width and the caption sits at the top of the clip, above the person, never over a face (`--text-pos`, `--focus`, `--fill 0.62` adjust it).
 - Cut clips over about 40 seconds to the best 15 to 35 seconds with `--start M:SS --end M:SS`.
