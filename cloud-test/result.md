@@ -1,0 +1,10 @@
+# Cloud clip-maker test (Linux)
+
+1. SETUP: worked, with a gotcha. `pip` is for Python 3.13 but `python3` is /usr/local/bin Python 3.11, so plain `pip install` didn't reach it. `python3 -m pip install -U pillow yt-dlp` fixed that. Pillow 13.0.0, raqm=True. fonts-inter was already installed (Inter, Inter Display OTFs present).
+   Also: the checkout started on a detached HEAD, and local `main` was stale and had no tools/. I ran `git checkout main` and fast-forwarded to origin/main (299b2e8).
+2. CAPTION: worked. Both runs gave rc=0. stderr: `caption font: /usr/share/fonts/opentype/inter/Inter-SemiBold.otf`. stdout: `1080 239`.
+3. CLIP: worked. 5.6s real, 15.7s user. Output 2,246,584 bytes (~2.2 MB) for 5s. In frame.png the captions are black bold text on white rounded boxes, and the emoji (🤯 🔥) are in colour. caption1.png shows black Inter text and a colour 😭 (transparent PNG). mp4 deleted, not committed.
+4. QUEUE: worked. Needed today (2026-11-30, LA time): N3on 6, Jynxzi 6, IShowSpeed 4, others 4. Nothing posted/scheduled yet. Max 3 per other streamer.
+5. NETWORK: failed (both). Twitch: `ERROR: jynxzi: Unable to download JSON metadata: ... Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)`. Kick: the same 403 for n3on, plus a warning that no impersonate target is available. No clip downloads attempted.
+6. BRANCH TEST: push of orphan `media-probe` worked. Force-push after amend worked (it printed `fatal: expected 'acknowledgments', received 'packfile'` / `push negotiation failed; proceeding anyway`, but it went through). Deleting the remote branch failed: `error: RPC failed; HTTP 403 curl 22 The requested URL returned error: 403 / send-pack: unexpected disconnect while reading sideband packet`. `gh api -X DELETE .../git/refs/heads/media-probe` was also refused: `Write access to this GitHub API path is not permitted through this proxy. (HTTP 403)`. So `media-probe` still exists on the remote and needs deleting by hand. Worktree removed, back on main.
+7. SAVE: see git log.
