@@ -70,7 +70,8 @@ Buffer needs each video at a public link. The videos go on the `media` branch, w
 REPO=$(pwd); TODAY=$(TZ=America/Los_Angeles date +%Y%m%d); YDAY=$(TZ=America/Los_Angeles date -d yesterday +%Y%m%d)
 git worktree remove --force /tmp/mp 2>/dev/null; git worktree prune
 git worktree add --detach /tmp/mp && cd /tmp/mp && git checkout -q --orphan media && git rm -rfq . ; git clean -fdxq
-if git fetch -q origin media 2>/dev/null; then git checkout -q FETCH_HEAD -- . ; fi
+if git fetch -q origin media 2>/dev/null; then git checkout -q FETCH_HEAD -- '*.mp4' 2>/dev/null || true; fi
+find . -mindepth 2 -name '*.mp4' -not -path './.git/*' -delete 2>/dev/null
 for f in *.mp4; do case "$f" in $TODAY-*|$YDAY-*) ;; *) rm -f "$f";; esac; done
 cp "$REPO"/clips/ready/<name>.mp4 "$TODAY-<name>.mp4"      # one line per clip made in this run
 git add -A && git commit -qm "media $TODAY" && git push --force origin media; cd "$REPO"
