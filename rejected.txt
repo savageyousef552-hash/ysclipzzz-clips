@@ -44,3 +44,35 @@
 2026-12-01 | https://www.twitch.tv/2xrakai/clip/AbrasiveBumblingUdonTheTarFu-Ssyf31BnRerpHRDX | talking head of another person, censored slur
 2026-12-01 | https://kick.com/n3on/clips/clip_01M8P1QHD1EB21TJN3Z2J04ZMT | sushi table talk, nothing to see
 2026-12-01 | https://kick.com/n3on/clips/clip_01M8PD6M6SAMP8MAS8S8RKGM0W | woman sitting on fire pit, nothing clear
+2026-11-30 | https://kick.com/n3on/clips/clip_01M8NAWGZ1DJ7RM49N5WRWDN7Z | sushi table talk, nothing visible without sound
+2026-11-30 | https://kick.com/n3on/clips/clip_01M8NADT5TPVF4JNT14AJZ66KF | sushi table talk, nothing visible without sound
+2026-11-30 | https://kick.com/n3on/clips/clip_01M8QWAQYX5ZF4GMR26H6EVE4P | sauna/gym talk, nothing visible without sound
+2026-11-30 | https://kick.com/n3on/clips/clip_01M8P40AKRDTQZ04Y08E47DJ25 | car back-seat talk, nothing visible without sound
+2026-11-30 | https://kick.com/n3on/clips/clip_01M8P2VC9F1ZWPF0QXYR05J1X3 | outdoor talk, nothing visible without sound
+2026-11-30 | https://kick.com/n3on/clips/clip_01M8NZJ8WKVAGVAMS9P88YE9P0 | reacting to someone else's YouTube video
+2026-11-30 | https://kick.com/n3on/clips/clip_01M8QCRE7VEA3AAS42X4TE03QK | mall walk talk, nothing visible without sound
+2026-11-30 | https://kick.com/n3on/clips/clip_01M8PB5FHAMWYSBM2X8HCVE0EJ | sushi table talk, nothing visible without sound
+2026-11-30 | https://kick.com/n3on/clips/clip_01M8P59SNDFY68MZPGZY076P42 | same backpack gift as gggv clip (repeat topic)
+2026-11-30 | https://kick.com/n3on/clips/clip_01M8PKGA27ZMY6E8R99BAXEQCV | same backpack gift as gggv clip (repeat topic), 180s
+2026-11-30 | https://kick.com/n3on/clips/clip_01M8NZ9ERPS3FZ4TDQ99DV7X88 | dark car shot, messy, nothing clear
+2026-11-30 | https://kick.com/n3on/clips/clip_01M8Q1WF1D2C657CNPJSK400K9 | GTA driving, hits a person, nothing clear
+2026-11-30 | https://www.twitch.tv/ishowspeed/clip/ViscousSuccessfulDeerTF2John-L4PaFZSA7wUkmEfk | GTA 6 cutscene with gore
+2026-11-30 | https://www.twitch.tv/kaicenat/clip/OriginalArborealPandaPraiseIt-L9A0LuJJ6uFk3L51 | drilling a crate, nothing happens on camera
+2026-11-30 | https://www.twitch.tv/kaicenat/clip/BigConsiderateRaisinOSkomodo-efqxT0Pl7Z_ZDTR5 | dark car talk
+2026-11-30 | https://www.twitch.tv/kaicenat/clip/HorribleGrotesqueZebraKappa-YHvNVtFYgmzIK9WR | chair reactions only, nothing to follow
+2026-11-30 | https://www.twitch.tv/kaicenat/clip/AntsyAuspiciousEmuKippa-xFjrQzbNHLe63e17 | GTA pushing NPCs into water, small cam
+2026-11-30 | https://www.twitch.tv/kaicenat/clip/ConfidentYawningCarabeefOhMyDog-let1E96ozJi5tp9s | talk only
+2026-11-30 | https://www.twitch.tv/marlon/clip/ThankfulDeterminedPterodactylPeteZaroll-e-FAQQ7QRkbaAw3E | dark selfie talk
+2026-11-30 | https://www.twitch.tv/marlon/clip/FancyTrappedStapleAliens-KNFjxOXXSX9DBqnw | sit-down talk
+2026-11-30 | https://www.twitch.tv/marlon/clip/TsundereRoughNarwhalVoteYea-EzRy5eRrTWEIADfl | phone photo with blood on sheets
+2026-11-30 | https://www.twitch.tv/stableronaldo/clip/BitterTransparentGrasshopperVoteNay-IKihvKyXpUwWCOn- | desktop/X screens, unreadable
+2026-11-30 | https://www.twitch.tv/stableronaldo/clip/UglyNeighborlyWrenchANELE-cwVvtun7ETs3MNxu | Valorant multi-cam mess, nothing clear
+2026-11-30 | https://www.twitch.tv/jasontheween/clip/FrozenCooperativeTildeYee-ztb3UxMggru6-ebA | multi-cam Valorant, nothing clear
+2026-11-30 | https://www.twitch.tv/silky/clip/SweetSmoggySparrowAMPEnergyCherry-5HcMfszYwNicpLHr | food tier list screen, talk
+2026-11-30 | https://www.twitch.tv/2xrakai/clip/AliveBigNigiriBrokeBack-j9REPbHea5IhcA5r | profanity subtitles, roughhousing (possible minor)
+2026-11-30 | https://www.twitch.tv/2xrakai/clip/OutstandingUgliestOilDoritosChip-j3H3a1vaNrXOGAhI | chat overlay over video with near-slur, possible minor
+2026-11-30 | https://www.twitch.tv/2xrakai/clip/BraveHilariousCroissantNinjaGrumpy-hFltTZssMLgv_pcg | dark night, chat with near-slur
+2026-11-30 | https://www.twitch.tv/caseoh_/clip/VivaciousHeartlessEmuPrimeMe-pIpNtznVrS8feafU | dark horror game, nothing clear
+2026-11-30 | https://www.twitch.tv/caseoh_/clip/PoisedModernSaladPeanutButterJellyTime-b8UAfsdoYQwb_7Hj | dark horror game
+2026-11-30 | https://www.twitch.tv/caseoh_/clip/FragileHorribleSquirrelWholeWheat-iDfY_3tFQ2uWCdgb | dark horror game
+2026-11-30 | https://www.twitch.tv/xqc/clip/AnnoyingObservantCaterpillarWow-LmFaMfF33c-8fzi9 | someone else's dashcam crash compilation
