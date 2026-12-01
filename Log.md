@@ -26,3 +26,11 @@
 - 25 candidates screened (5 N3on, 4 Jynxzi, 3 IShowSpeed, 13 others: Lacy 3, StableRonaldo 3, JasonTheWeen 2, Silky 2, Kai Cenat 1, Rakai 2), 23 rejected. Main reasons: N3on clips were all talk or walking with nothing to see, plus one repeat of the patio dance. Speed: in-game nudity (GTA 6 shower) and dark GTA missions. Jynxzi: someone else's football broadcast. Others: racial slur in chat (Silky), map screens with tiny cams (StableRonaldo), messy multi-cam or other people's streams (JasonTheWeen), GTA carjacking (Kai), and Rakai clips about fights with offensive chat (he may be a minor).
 - Marlon and Tylil (Clover Boys) returned no clips in the last 24h. Trending roster not screened (budget used).
 - No errors. queue.py plan after the run: still needed N3on 2, Jynxzi 0, IShowSpeed 2, others 7 (7 slots left today).
+- Scheduled for 2026-11-30 20:30 (Lacy): LACY PULLS A ONE OF ONE AUTOGRAPH CARD 🤯 buffer:6b0e42cdd9c179bf354d544a
+- Scheduled for 2026-11-30 21:15 (Marlon): MARLON SHOWS OFF HIS OLD SCHOOL M3 🚗 buffer:6b0e42d4d9c179bf354d569e
+- Cloud run (7:35 PM PT). Buffer had 0 scheduled posts, so the limit was 6. 2 clips scheduled:
+  - Lacy: "LACY PULLS A ONE OF ONE AUTOGRAPH CARD 🤯" (8:30 PM, buffer:6b0e42cdd9c179bf354d544a). Cut to 0:02-0:34. Chat box hidden with delogo (rude/sexual lines).
+  - Marlon: "MARLON SHOWS OFF HIS OLD SCHOOL M3 🚗" (9:15 PM, buffer:6b0e42d4d9c179bf354d569e). Chat box hidden with delogo (rude lines).
+- 26 candidates screened (7 N3on, 5 IShowSpeed, 14 others: Kai Cenat 2, Lacy 2, Marlon 2, StableRonaldo 2, Silky 1, JasonTheWeen 1, CaseOh 2, Fanum 1, Rakai 1), 24 rejected. Main reasons: N3on clips had nothing to follow without sound (gift bags never opened on camera, sushi talk, water dump not visible, fire pit) or repeated the sound-healing topic. Speed: GTA 6 gore, cutscene with profanity subtitles, phone menus, Fortnite shop clips that look like old footage (sub counter ~62.3M vs 63.1M today). Others: Discord call grids and desktop screens, dark horror, GTA driving with sexual dialogue subtitles, profanity subtitles, Rakai clip of another person with a censored slur.
+- Jynxzi not screened (0 needed). Tylil, Sketch and DukeDennis returned no clips in the last 24h.
+- No errors. queue.py plan after the run: still needed N3on 2, Jynxzi 0, IShowSpeed 2, others 5 (5 slots left today, 8:30-10:45 PM).
