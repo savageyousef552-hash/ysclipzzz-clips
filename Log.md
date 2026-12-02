@@ -97,3 +97,20 @@
   - Jynxzi: "JYNXZI TAKES DAMAGE BUT STILL GETS THE KILL 🎯" (2026-12-02 8:30 AM, the only slot left after 10:45 PM was the next morning). Rainbow Six, kill feed shows o_Jynxzi killing quiet-Lobster, 4 VS 3, +100 Kill. Cam box 0,0.605,0.295,0.395. Chat box hidden with delogo ("Fucking adds bro").
 - 15 candidates screened (4 N3on, 6 Jynxzi, 5 IShowSpeed), 13 rejected. Others were not screened because their quota for 2026-12-01 was already full (others 0), and only one slot was left in the day. Main reasons: N3on clips were talk only, an unclear store scene with Fousey, a crowd confrontation, and a suggestive pilates session. Jynxzi: sexual subtitles plus slur talk in chat, scoreboard-only, dark aimless walking, talk-only. Speed: pause menu, a crude caricature drawing, a dark GTA military base with guns, and two clips that look like old footage (Apple store IRL and an FC match in an old layout, with lower follower counts than his live GTA 6 stream).
 - No errors. 2026-12-01 ended at 15 of 20 (no N3on clip passed all day). queue.py plan after the run: day 2026-12-02, still needed N3on 6, Jynxzi 5, IShowSpeed 4, others 10 (19 slots left).
+
+## 2026-12-02
+- Scheduled for 2026-12-02 09:15 (JasonTheWeen): JASON GOES FROM 7-8 DOWN TO 9-8 MATCH POINT 🔥 buffer:6b10302871a76a20a0ace30d
+- Scheduled for 2026-12-02 10:00 (N3on): N3ON ARM WRESTLES LYING ON THE CLIMBING GYM FLOOR 💪 buffer:6b10302fa35f7f5707de3f5c
+- Scheduled for 2026-12-02 10:45 (Jynxzi): JYNXZI PULLS A PURPLE BLACKOUT... IT'S A DUPLICATE 💀 buffer:6b1030363597381af1568465
+
+## 2026-12-02
+- Scheduled for 2026-12-02 09:15 (JasonTheWeen): JASON GOES FROM 7-8 DOWN TO 9-8 MATCH POINT 🔥 buffer:6b10302871a76a20a0ace30d
+- Scheduled for 2026-12-02 10:00 (N3on): N3ON ARM WRESTLES LYING ON THE CLIMBING GYM FLOOR 💪 buffer:6b10302fa35f7f5707de3f5c
+- Scheduled for 2026-12-02 10:45 (Jynxzi): JYNXZI PULLS A PURPLE BLACKOUT... IT'S A DUPLICATE 💀 buffer:6b1030363597381af1568465
+- Cloud run (6:35 AM PT). Buffer had 1 scheduled post, so the limit was 6. queue.py plan before the run: day 2026-12-02, still needed N3on 6, Jynxzi 5, IShowSpeed 4, others 10 (19 slots left). Screened 40 as the owner asked on 2026-11-30, listing up to 40 clips per channel. 3 clips scheduled:
+  - JasonTheWeen: "JASON GOES FROM 7-8 DOWN TO 9-8 MATCH POINT 🔥" (9:15 AM). Valorant 1v1, score bar shows 7-8, 8-8, 9-8, then MATCH POINT. Cam box 0,0,0.25,0.275. Chat box hidden with delogo ("ass vs ass", "FUCKRZ").
+  - N3on: "N3ON ARM WRESTLES LYING ON THE CLIMBING GYM FLOOR 💪" (10:00 AM). IRL, cut to 0:03-0:37. No winner claimed because it is not clear from the picture. No chat overlay.
+  - Jynxzi: "JYNXZI PULLS A PURPLE BLACKOUT... IT'S A DUPLICATE 💀" (10:45 AM). Alpha pack opening, purple Blackout card then DUPLICATE. Cam box 0,0.55,0.3,0.45, fill 0.9. Chat hidden with delogo ("Always horny idiot").
+- 40 candidates screened (4 N3on, 6 Jynxzi, 5 IShowSpeed, 25 others: Kai Cenat 5, Lacy 4, Marlon 3, StableRonaldo 3, JasonTheWeen 3, Rakai 2, CaseOh 4, xQc 2), 37 rejected. Main reasons: N3on clips were talk (restaurant, mall with Fousey, climbing gym with nothing happening); other N3on titles were fights or crude and were not downloaded. Jynxzi: menus, operator select, desktop OBS screen, profanity subtitles, and one clip of the same kill moment that was already posted (jynxzi-damage-kill). Speed: aimless GTA 6 driving, shootout with bodies, a drug-smuggling mission with profanity, a cutscene, knocking an old woman off her scooter. Others: GTA sexual scenes (Kai x2), GTA gore (Marlon), dark driving and dark horror (Kai, CaseOh), desktop screens (Lacy, Jason, CaseOh Wordle, xQc quiz), talk-only and AI avatars (StableRonaldo), reaction to someone else's dashcam (CaseOh), roulette gambling (xQc), a crowded unclear room and talk with censored profanity (Rakai).
+- Silky, Tylil (Clover Boys), Sketch and DukeDennis returned no clips in the last 24h. Kick printed a yt-dlp warning about impersonation not being available, but the plain listing and downloads worked.
+- No errors. queue.py plan after the run: still needed N3on 5, Jynxzi 4, IShowSpeed 4, others 9 (16 slots left today).
