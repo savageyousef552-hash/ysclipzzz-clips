@@ -385,3 +385,41 @@
 2026-12-02 | https://www.twitch.tv/agent00/clip/BenevolentArtsyDelicataBabyRage-O4gSH48C1_1P0-QP | car customization menus
 2026-12-02 | https://www.twitch.tv/agent00/clip/TiredSquareBatteryRalpherZ-Zjuz_PnOMZvhA3Ug | talk only, slur in chat
 2026-12-02 | https://www.twitch.tv/plaqueboymax/clip/FantasticCallousAlmondCoolStoryBro-hgE4F1CbL1B0iZF4 | reaction to a photo, rude chat
+2026-12-02 | https://www.twitch.tv/jynxzi/clip/DullIgnorantFungusHotPokket-qBBExhsFhdF6msDy | talk only, crude subtitle
+2026-12-02 | https://www.twitch.tv/jynxzi/clip/AttractiveLongPeanutCorgiDerp-vFWAxZecCVfc6j8s | talk and desktop dashboard screens
+2026-12-02 | https://www.twitch.tv/jynxzi/clip/HonorableBlitheCheddarSeemsGood-KXzawqUHvV1SOibG | scoreboards and talk, nothing clear
+2026-12-02 | https://www.twitch.tv/jynxzi/clip/AwkwardFineGarbageOpieOP-VB9i__OClCkSqDkp | talk only, censored profanity
+2026-12-02 | https://www.twitch.tv/jynxzi/clip/UnsightlyApatheticCaribouGingerPower-4vlHxYMuf6qECLRk | drinking beer, scoreboards and replays
+2026-12-02 | https://www.twitch.tv/jynxzi/clip/ConcernedTawdryTireTTours-0dz2Jcpy_3ETDfnK | talk only
+2026-12-02 | https://www.twitch.tv/ishowspeed/clip/DirtyDeterminedBurritoTwitchRPG-yTKtBu7CGaMXTZMk | GTA cutscene
+2026-12-02 | https://www.twitch.tv/ishowspeed/clip/StupidSpikyParrotOpieOP-yRwirVUyABiLrEu4 | GTA aimless crouching, body on floor
+2026-12-02 | https://www.twitch.tv/ishowspeed/clip/PatientSmilingFishPeoplesChamp-Td5nzYxAIDgyvqui | GTA aimless jet ski ride
+2026-12-02 | https://www.twitch.tv/ishowspeed/clip/UgliestPrettiestDonutTBTacoLeft-u-5sg1CNa2CSDa-k | GTA bikini cutscene and shooting
+2026-12-02 | https://www.twitch.tv/ishowspeed/clip/RoundModernTeaYouWHY-QN7FuL5a6sGHVrvu | brand reveal repeat, already posted
+2026-12-02 | https://www.twitch.tv/ishowspeed/clip/FaithfulVastFlamingoStinkyCheese-9jnjB-oNxIBD2noB | brand reveal repeat, already posted
+2026-12-02 | https://www.twitch.tv/kaicenat/clip/ColdbloodedResourcefulMosquitoTTours-APvV2H-IiAQOZJ-_ | dark GTA, profanity subtitle, C4 talk
+2026-12-02 | https://www.twitch.tv/kaicenat/clip/ObeseDelightfulWallabyHotPokket-Im4zmCqK9pfggDPe | repeat of armor suit topic
+2026-12-02 | https://www.twitch.tv/kaicenat/clip/FrigidTangibleSardineLitty-Xh7Cd9PUHQ54KzQU | talk only
+2026-12-02 | https://www.twitch.tv/lacy/clip/OriginalRacyDelicataEagleEye--6JONszNw-Q_hKuS | talk only, reaction to another stream
+2026-12-02 | https://www.twitch.tv/lacy/clip/BlightedPlacidTofuPogChamp-hvZ2u66POCRup0DX | aimless Fortnite building
+2026-12-02 | https://www.twitch.tv/lacy/clip/TentativeWittySrirachaGingerPower-2IZxBjJ5qSFbQ-BU | desktop screen, shirtless photos
+2026-12-02 | https://www.twitch.tv/lacy/clip/EnchantingEndearingGrassMVGame-qjhixyALd7cTLvTt | talk only on bed
+2026-12-02 | https://www.twitch.tv/marlon/clip/AwkwardGentleClintmullinsChocolateRain-7tDQKWpKXxaxcoFr | talk only, title claim not visible
+2026-12-02 | https://www.twitch.tv/stableronaldo/clip/GrossFineAirGuitarTwitchRPG-RfyIkwRY08_DdaMk | static image, suggestive subtitle
+2026-12-02 | https://www.twitch.tv/stableronaldo/clip/DependableTubularLorisHotPokket-zZAR_r_1UlfTg1JN | desktop YouTube screen
+2026-12-02 | https://www.twitch.tv/stableronaldo/clip/GrotesqueOpenYogurtFreakinStinkin-b5ZUduB_yBKZa27j | talk only, sexual chat
+2026-12-02 | https://www.twitch.tv/silky/clip/GoldenMiniatureCrabsBudBlast-vSfXG4ol0Zqxy3b9 | mukbang talk, rude chat
+2026-12-02 | https://www.twitch.tv/silky/clip/CulturedGeniusTurnipSMOrc--8jvZSglRxUyt_ZD | slur in chat
+2026-12-02 | https://www.twitch.tv/caseoh_/clip/CleverDeadDumplingsEagleEye-yPrwGat0b7GgeQHE | nothing happens, pause menu
+2026-12-02 | https://www.twitch.tv/caseoh_/clip/RelatedFriendlyAdminHeyGuys-gsB6ge4AIe_vxoaE | dark brawl game
+2026-12-02 | https://www.twitch.tv/caseoh_/clip/AnimatedGenerousVelociraptorFeelsBadMan-pn5tHV6xnqBF9L1B | dark horror and desktop
+2026-12-02 | https://www.twitch.tv/caseoh_/clip/FitFastAnteaterDoritosChip-aISaot52tRlR-2si | horror hallway, unclear
+2026-12-02 | https://www.twitch.tv/caseoh_/clip/WimpyBrainyPuppyPeanutButterJellyTime-j-n7RMJK5uLdG5HI | dark horror, nothing happens
+2026-12-02 | https://www.twitch.tv/xqc/clip/MistyResourcefulParrotFeelsBadMan-TzbqJSH2lnJVzgCn | shooting police, guns
+2026-12-02 | https://www.twitch.tv/xqc/clip/CharmingBovineGiraffeCharlieBitMe-d_SZAqT6DxGn-8GT | robbery game, people knocked down
+2026-12-02 | https://www.twitch.tv/xqc/clip/BetterGleamingHippoDancingBanana-BkNG7ZLphk-0BMNo | someone else's TV show
+2026-12-02 | https://www.twitch.tv/fanum/clip/SeductivePoorMageCoolCat-DkRf44qkhnZjolJM | GTA suggestive scene
+2026-12-02 | https://www.twitch.tv/fanum/clip/DepressedFreezingRadicchioFrankerZ-qkFau43IGXLvVwPg | profanity in game subtitles, cutscene
+2026-12-02 | https://www.twitch.tv/lacy/clip/StormyDaintySquirrelSoonerLater-POqYH_ro3UBkttf8 | spectating Fortnite, nothing clear
+2026-12-02 | https://www.twitch.tv/kaicenat/clip/TenderBigPotDoubleRainbow-XAdlJ75_cpO0tLsc | unclear, chat mocking elves, rude chat
+2026-12-02 | https://www.twitch.tv/kaicenat/clip/ReliableStupidAniseSoBayed-t3Pt4rrElYcRDWZ2 | aimless GTA wading with gun
