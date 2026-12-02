@@ -314,3 +314,38 @@
 2026-12-02 | https://www.twitch.tv/xqc/clip/CoweringPrettyGalagoGingerPower-XiaXW9Zd_dzapkCR | desktop quiz website
 2026-12-02 | https://www.twitch.tv/xqc/clip/BrightPiercingTubersLitFam-g9bc81xo2dcCN-XY | gambling roulette
 2026-12-02 | https://www.twitch.tv/kaicenat/clip/SpookyTameMagpieHeyGirl-kFun2aPM2QreF0U5 | mostly dark highway driving, crash only in last seconds
+2026-12-02 | https://kick.com/n3on/clips/clip_01M8T6F7R117Q1G2RJY9MCYQ6K | talk only in hotel hallway
+2026-12-02 | https://kick.com/n3on/clips/clip_01M8SHZ2BWE06BW83S0219KAFV | unclear store scene with Fousey, nothing visible happens
+2026-12-02 | https://www.twitch.tv/jynxzi/clip/ResilientSmilingManateeStoneLightning-F3KUr3xq8Vt-qGjP | plant not shown, ends with dropped defuser; suggestive chat
+2026-12-02 | https://www.twitch.tv/jynxzi/clip/RepleteBreakableTapirKappaWealth-eOBK-i3v_pYS3iIc | drinking beers counter, mostly menus
+2026-12-02 | https://www.twitch.tv/jynxzi/clip/TastyComfortablePterodactylCurseLit-X80wd9w4SY0gG7VG | aimless gameplay, nothing clear
+2026-12-02 | https://www.twitch.tv/jynxzi/clip/WonderfulMagnificentPistachioPogChamp-D35oeSiMC0pg5pKe | censored profanity subtitle, lost round
+2026-12-02 | https://www.twitch.tv/jynxzi/clip/TallFrailPterodactylCharlieBitMe-ndeU_2t0dfxj1FSv | mostly scoreboard and menus
+2026-12-02 | https://www.twitch.tv/ishowspeed/clip/IronicCoyWeaselDansGame-vSbQHomd0j-HLAJd | produced montage video
+2026-12-02 | https://www.twitch.tv/ishowspeed/clip/HungryImpossibleCrabsKappaRoss-eHm8OxHI_nUU5CR5 | duplicate of brand reveal moment
+2026-12-02 | https://www.twitch.tv/ishowspeed/clip/SpoopySlickClintTBTacoLeft-oHwda4fKYlAjlcri | duplicate of brand reveal moment
+2026-12-02 | https://www.twitch.tv/ishowspeed/clip/PoorLovelyGerbilBIRB-p8jT8zrtQ0L5sfkZ | duplicate of brand reveal moment
+2026-12-02 | https://www.twitch.tv/ishowspeed/clip/HilariousGenerousTofuRuleFive-wzvAeC7qxGPFxaz3 | GTA cutscene and pause menu
+2026-12-02 | https://www.twitch.tv/ishowspeed/clip/SolidPluckyMilk4Head-Q-u6wEy15QGfEoww | shooting an alligator in GTA (animal harm)
+2026-12-02 | https://www.twitch.tv/kaicenat/clip/EnergeticAbrasiveManateeKlappa-tTb1J_f24lJ6H57F | GTA robbery with guns and body on floor
+2026-12-02 | https://www.twitch.tv/kaicenat/clip/FreezingClearWalletHeyGuys-DAy7yr9h98jcWCec | armor suit repeat, slur in chat
+2026-12-02 | https://www.twitch.tv/kaicenat/clip/SilkyRelentlessBorkRiPepperonis-NJGOAx0ZjECn0uB5 | AI avatar call, talk only
+2026-12-02 | https://www.twitch.tv/kaicenat/clip/InspiringAlertShrimpOpieOP-JmI6pONq84z2X9zH | AI avatar call, talk only
+2026-12-02 | https://www.twitch.tv/lacy/clip/CovertCoweringPenguinPeanutButterJellyTime-Cd9Z9jkcBfxp9Vak | static promo graphic, talk only
+2026-12-02 | https://www.twitch.tv/lacy/clip/SmallCreativeAlmondArgieB8-Ft8vy-11-EVj7WVo | desktop screen
+2026-12-02 | https://www.twitch.tv/lacy/clip/MotionlessUninterestedPenguinMcaT-OW9hUq_tWlVbYzsf | static promo graphic, talk only
+2026-12-02 | https://www.twitch.tv/marlon/clip/StrongResourcefulFinchTebowing-1N-PTihtZhnLuG5a | IRL parking lot talk only
+2026-12-02 | https://www.twitch.tv/jasontheween/clip/EnticingWimpyMallardTakeNRG-VqK8sH7beUuF_WBB | unclear score, knife kill
+2026-12-02 | https://www.twitch.tv/jasontheween/clip/ColdRenownedRabbitUncleNox-ngKMVekMIUjMWpdT | drone footage, nothing clear happens
+2026-12-02 | https://www.twitch.tv/jasontheween/clip/GeniusOpenBadgerFeelsBadMan-KH7H7cPFZ9mjnHf_ | kitchen talk, censored profanity
+2026-12-02 | https://www.twitch.tv/stableronaldo/clip/ColdbloodedLuckyTubersSMOrc-wL3hTS2mUkKVh5b4 | settings menu
+2026-12-02 | https://www.twitch.tv/stableronaldo/clip/EasyCrispyClintmullinsCeilingCat-fE15jEgcicWjLKCj | AI avatar call
+2026-12-02 | https://www.twitch.tv/silky/clip/BusyHelpfulGullPlanking-xSBu4dPpwrSQJvL1 | AI avatar and someone else's commercial
+2026-12-02 | https://www.twitch.tv/silky/clip/OriginalBitterNeanderthalOptimizePrime-kXuso5smOvlHl4xU | desktop screen
+2026-12-02 | https://www.twitch.tv/silky/clip/SmallBoxyHerringSSSsss-YMTyvAJnJflaM8Yq | restaurant talk, profanity in chat
+2026-12-02 | https://www.twitch.tv/caseoh_/clip/WanderingDignifiedQuailKevinTurtle-o7zvxTzmM__EgTGQ | dark game with axe, pause menu
+2026-12-02 | https://www.twitch.tv/caseoh_/clip/EnjoyableBadCobblerKappaClaus-ixx43Uz0_eO-SfmZ | pause menu, dark
+2026-12-02 | https://www.twitch.tv/caseoh_/clip/InspiringRacyChinchillaOhMyDog-gO2H2MyfQ2Yr5VQS | dark game with axe, pause menu
+2026-12-02 | https://www.twitch.tv/caseoh_/clip/BlightedSaltyCocoaSeemsGood-nTxpOJJNZfaHArAP | reaction to someone else's TikTok
+2026-12-02 | https://www.twitch.tv/xqc/clip/TangentialProtectiveSkunkRlyTho-1uzxEoRMO837ZCRf | masked robbery with guns
+2026-12-02 | https://www.twitch.tv/agent00/clip/MushyGrossOysterRedCoat--I4yVR0CIW0kLok8 | customization menu only
