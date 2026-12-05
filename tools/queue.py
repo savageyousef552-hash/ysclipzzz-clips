@@ -33,9 +33,12 @@ OTHER_CAP = 3       # at most this many a day from any one other streamer
 OTHER_TOTAL = 10    # all other streamers together, per day: they fill what the three above
                     # cannot (the user's instruction on 2026-11-30); it was 4 before
 # The 20 posting times of a day, 45 minutes apart.
-SLOTS = ["08:30", "09:15", "10:00", "10:45", "11:30", "12:15", "13:00", "13:45",
+# Overnight times were added on 2026-12-05 (the owner's instruction), so a clip
+# made late in the evening does not wait for 8:30 the next morning. The day still
+# holds at most DAILY_LIMIT posts; a clip takes the earliest free time.
+SLOTS = ["00:15", "01:30", "02:45", "04:00", "05:15", "06:30", "07:30", "08:30", "09:15", "10:00", "10:45", "11:30", "12:15", "13:00", "13:45",
          "14:30", "15:15", "16:00", "16:45", "17:30", "18:15", "19:00", "19:45",
-         "20:30", "21:15", "22:00", "22:45"]
+         "20:30", "21:15", "22:00", "22:45", "23:30"]
 # Marathon mode (the owner's instruction, 2026-12-05): while marathon.txt exists in
 # the repository root, the whole day goes to the four streamers of the joint
 # stream and nobody else. Delete marathon.txt to go back to the normal plan.
