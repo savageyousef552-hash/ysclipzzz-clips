@@ -881,8 +881,6 @@
 2026-12-05 | https://kick.com/n3on/clips/clip_01M8ZX8Z7ZAB0ZV6TR489ZSAFM | kitchen talk only
 2026-12-05 | https://www.twitch.tv/jynxzi/clip/SparklingCarefulGrassDerp-GbEZxVOzXyowd52O | drinking shots at a bar
 2026-12-05 | https://www.twitch.tv/jynxzi/clip/BlushingSmoggyDumplingsBabyRage-qVhNWtyCvMe4jE5P | cocaine subtitle, drinking
-2026-12-05 | https://www.twitch.tv/jynxzi/clip/ResourcefulResourcefulBobaCurseLit-qZKCo5c4iUVq95SH | hotel drinking talk
-2026-12-05 | https://www.twitch.tv/jynxzi/clip/PowerfulFlaccidJellyfishBleedPurple-4CeQB5CcNCKw0zlq | hotel talk with champagne, unclear
 2026-12-05 | https://www.twitch.tv/jynxzi/clip/FlaccidLovelyTrayRaccAttack-i-L7F8V4meLlwMD2 | trivia screen
 2026-12-05 | https://www.twitch.tv/jynxzi/clip/IncredulousNaiveChipmunkBabyRage-2tf89Ve1e-7skqWj | drinking talk with profanity subtitle
 2026-12-05 | https://www.twitch.tv/ishowspeed/clip/AgreeableCloudyStrawberryLitFam-OQILfEs8LAk_WbcS | GTA shootout with profanity subtitles
@@ -897,7 +895,6 @@
 2026-12-05 | https://www.twitch.tv/lacy/clip/ThoughtfulWanderingPlumberWow-Vu9dmBX04SoEEnN2 | talk only
 2026-12-05 | https://www.twitch.tv/lacy/clip/KathishTentativeLyrebirdDAESuppy-_0E2cHjigWpJhQgw | room decorating, nothing happens
 2026-12-05 | https://www.twitch.tv/lacy/clip/AgitatedWittyHyenaLitFam-ht61gyfBEmalffOv | spectating someone else's Fortnite win
-2026-12-05 | https://www.twitch.tv/stableronaldo/clip/OilyVibrantHamburgerTF2John-5jdklTk4AdI4L4Lb | dice toss in hotel, drinking, unclear
 2026-12-05 | https://www.twitch.tv/stableronaldo/clip/CrunchyDifficultCatSMOrc-qEWZ5a9usIwhqEgy | talk with beer on a terrace
 2026-12-05 | https://www.twitch.tv/stableronaldo/clip/CooperativeTubularDragonflyMau5-3B2S-crKjb9ijzfK | casino gambling
 2026-12-05 | https://www.twitch.tv/jasontheween/clip/WrongRamshackleGullSquadGoals-9gTvq3wzuFGFDe_x | hair dye talk
@@ -920,10 +917,6 @@
 2026-12-05 | https://kick.com/n3on/clips/clip_01M914WJMM1KVSWSBS3WYGKCKT | horse ride, N3on not shown, nothing happens
 2026-12-05 | https://kick.com/n3on/clips/clip_01M8ZAB84SMYESAVTYH0WJXFGY | party bus phone talk
 2026-12-05 | https://kick.com/n3on/clips/clip_01M90H5J6AB7JVQMYE2P1W42HX | kitchen talk with 2 Chainz
-2026-12-05 | https://www.twitch.tv/jynxzi/clip/PlayfulBraveSushiPupper-Ss4xfom7-V_G_IPp | Vegas suite drinking
-2026-12-05 | https://www.twitch.tv/jynxzi/clip/RockyPrettyGoshawkPrimeMe-jXGgnOw310A-RKN- | Vegas suite drinking
-2026-12-05 | https://www.twitch.tv/jynxzi/clip/TolerantHedonisticRaccoonNinjaGrumpy-RiE8AYie1PkP3_e7 | Vegas suite drinking
-2026-12-05 | https://www.twitch.tv/jynxzi/clip/SquareTriumphantGerbilTBCheesePull-Qr7T3fv9B2MG3RoO | Vegas suite drinking, unclear
 2026-12-05 | https://www.twitch.tv/jynxzi/clip/BloodyAuspiciousWeaselYouDontSay-Z15lcnqexVjAWvXr | bar talk with crude subtitles
 2026-12-05 | https://www.twitch.tv/ishowspeed/clip/AbnegateLongPangolinTheThing-Xoy3I_0Y8Lc_rnv5 | club opener then PS5 error menus
 2026-12-05 | https://www.twitch.tv/ishowspeed/clip/DepressedSpoopyShrewTBTacoLeft-_Wek6SsDR1j4lN_P | GTA cutscene profanity subtitle
@@ -954,14 +947,10 @@
 2026-12-05 | https://www.twitch.tv/fanum/clip/FilthyZanyAntelopeKeyboardCat-iM0rrKe5QzqlD69e | GTA shootout
 2026-12-05 | https://www.twitch.tv/fanum/clip/TemperedHonestDootMikeHogu-NX4Fj8iE7ZSaKOtE | GTA club revealing, profanity
 2026-12-05 | https://www.twitch.tv/joe_bartolozzi/clip/FurryPlausibleWatercressJonCarnage-aphwj4xYv_YgUKHL | shots/drinking
-2026-12-05 | https://www.twitch.tv/joe_bartolozzi/clip/FancyBitterBadgerYouWHY-uGvlnnqHsDqv3qvC | drinking, hungover talk
 2026-12-05 | https://www.twitch.tv/joe_bartolozzi/clip/HandsomeRacyYogurtTheRinger-30NBYy4SOpXKdFqV | same 20K hit already posted
 2026-12-05 | https://www.twitch.tv/joe_bartolozzi/clip/DaintyBetterQuailMikeHogu-djALojkWoaAN2NOk | bathroom dice, unclear
 2026-12-05 | https://www.twitch.tv/joe_bartolozzi/clip/PolishedAnnoyingPangolinCoolStoryBob-4dNPVH3mu4mxIpl9 | dark, drinks, profanity
 2026-12-05 | https://www.twitch.tv/joe_bartolozzi/clip/BlitheIgnorantTofuArsonNoSexy-9bF9dgf9Q9ljhnsZ | unclear talk, crude subtitle
-2026-12-05 | https://www.twitch.tv/joe_bartolozzi/clip/TsundereAbstruseSwordRalpherZ-_N8inGBR--Jw7GwY | hookah smoking, drinking
-2026-12-05 | https://www.twitch.tv/joe_bartolozzi/clip/HilariousAnimatedClintGingerPower-pfWFdj0snaaUcLdU | hookah smoking, drinking
-2026-12-05 | https://www.twitch.tv/joe_bartolozzi/clip/SmokyGoldenRadishSuperVinlin-J8e_lHiHIW2F1nGD | hookah smoking
 2026-12-05 | https://www.twitch.tv/joe_bartolozzi/clip/EnchantingUnusualEmuThunBeast-do_9_vr-aYTgBi4W | unclear casino talk
 2026-12-05 | https://www.twitch.tv/joe_bartolozzi/clip/HilariousLuckyKleeArsonNoSexy-gA7Bx8u5dVeYNyS7 | unclear, dark suite
 2026-12-05 | https://www.twitch.tv/jynxzi/clip/ImpartialSpotlessHornetKappaRoss-jySzznC1rBj_7TYv | dark suite, unclear
@@ -979,7 +968,6 @@
 2026-12-05 | https://www.twitch.tv/lospollostv/clip/InterestingIntelligentAnacondaOSkomodo-VefysFC6R16zws5N | solo shirtless, profanity
 2026-12-05 | https://www.twitch.tv/lospollostv/clip/PricklyAgileAnacondaTheTarFu-GkKRUw2J22kLkmox | balcony talk
 2026-12-05 | https://www.twitch.tv/lospollostv/clip/HilariousCredulousMetalHassaanChop-y-Dts4Jl9xasSoCu | bar talk
-2026-12-05 | https://www.twitch.tv/lospollostv/clip/HyperStormyChickenTinyFace-SFJVG8YMOA2WG-ng | talk with drink
 2026-12-05 | https://www.twitch.tv/lospollostv/clip/AbrasivePopularKangarooMrDestructoid-qoEJfztgzUIoLsJv | unclear, likely same hit
 2026-12-05 | https://www.twitch.tv/lospollostv/clip/FantasticPreciousKangarooRedCoat-GbssgJd0rm0BxslW | balcony talk, unclear
 2026-12-05 | https://www.twitch.tv/stableronaldo/clip/AntediluvianDistinctSwordStinkyCheese-uRYSF_SD-BdankRp | walking in suite
@@ -988,7 +976,6 @@
 2026-12-05 | https://www.twitch.tv/stableronaldo/clip/PiliableAnnoyingClipzDxAbomb-LgYuKHRh06UnXyxs | unclear roulette talk
 2026-12-05 | https://www.twitch.tv/stableronaldo/clip/BlushingGiftedCroquetteRiPepperonis-sixY5hyTgcPwA8UR | unclear, chat
 2026-12-05 | https://www.twitch.tv/stableronaldo/clip/HumbleAbnegateSpaghettiMikeHogu-av9Wjb5iALqnakNt | unclear suite talk
-2026-12-05 | https://www.twitch.tv/stableronaldo/clip/SuspiciousCorrectOysterTebowing-gGLuJlT-0Rn9Czi3 | hookah smoking
 2026-12-05 | https://www.twitch.tv/stableronaldo/clip/CrunchyFamousRabbitFUNgineer-Fz8kfpJ_-6-XzLAN | unclear baccarat
 2026-12-05 | https://www.twitch.tv/stableronaldo/clip/NurturingCalmSandpiperDxAbomb-ZFRS7dYQMihQS2vu | solo shirtless talk
 2026-12-05 | https://www.twitch.tv/stableronaldo/clip/TsundereGrotesqueBubbleteaTTours-upLruOWEUF0kKMxS | vape
