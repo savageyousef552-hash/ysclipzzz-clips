@@ -36,6 +36,13 @@ OTHER_TOTAL = 10    # all other streamers together, per day: they fill what the 
 SLOTS = ["08:30", "09:15", "10:00", "10:45", "11:30", "12:15", "13:00", "13:45",
          "14:30", "15:15", "16:00", "16:45", "17:30", "18:15", "19:00", "19:45",
          "20:30", "21:15", "22:00", "22:45"]
+# Marathon mode (the owner's instruction, 2026-12-05): while marathon.txt exists in
+# the repository root, the whole day goes to the four streamers of the joint
+# stream and nobody else. Delete marathon.txt to go back to the normal plan.
+if (ROOT / "marathon.txt").exists():
+    CAPS = {"Jynxzi": 5, "StableRonaldo": 5, "LosPollosTV": 5, "Joe Bartolozzi": 5}
+    OTHER_CAP = 0
+    OTHER_TOTAL = 0
 LEAD_MINUTES = 25   # TikTok needs a scheduled time at least 15 minutes ahead
 
 
