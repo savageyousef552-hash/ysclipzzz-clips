@@ -251,3 +251,11 @@
 
 ## 2026-12-05
 - Posted 2026-12-05 00:25 (LosPollosTV): JYNXZI, RON AND JOE WAITING ON LOS IN VEGAS 😭 buffer:6b13ca48553e4aa09c0179f6
+- Scheduled for 2026-12-05 08:30 (Jynxzi): ROULETTE LANDS ON BLACK AND THEY LOSE IT 🤯 buffer:6b13cf51a9e9f3efc018e3a8
+- Scheduled for 2026-12-05 09:15 (StableRonaldo): RON CAN'T BELIEVE THAT HAND 😭 buffer:6b13cf62553e4aa09c038893
+- Scheduled for 2026-12-05 10:00 (LosPollosTV): LOS HITS AND THE WHOLE SQUAD JUMPS ON HIM 😭 buffer:6b13cf9c7dfe7571aa4374e5
+- Scheduled for 2026-12-05 10:45 (Joe Bartolozzi): THEY START COMPARING CHANNEL REVENUE 💰 buffer:6b13cfa8eaa13026b6550a25
+- Scheduled for 2026-12-05 11:30 (StableRonaldo): RON: "I GOTTA STOP" 😭 buffer:6b13cfaa440ea3142977d1c4
+- Owner's session (not a cloud run). The owner asked for clips of the joint Las Vegas marathon stream (Jynxzi, StableRonaldo, LosPollosTV, Joe Bartolozzi), allowed casino clips, added LosPollosTV and Joe Bartolozzi to the picks, and turned on marathon mode (`marathon.txt`): only these four until the marathon ends.
+- Posted at once: LosPollosTV link-up in the suite. Scheduled 08:30 Jynxzi roulette black, 09:15 StableRonaldo table shock, 10:00 LosPollosTV big hit, 10:45 Joe Bartolozzi revenue talk, 11:30 StableRonaldo "I gotta stop". Chat boxes hidden in all six.
+- 27 candidates looked at. Rejected and not used: crude subtitles (Jynxzi bar talk), drug talk in subtitles (Los suite plan), GTA club dancers (Joe), cigar at the table (Joe aura), drinking/hungover talk (Joe juggle), unclear talk clips. The source WonderfulBigSparrowOhMyDog was taken off rejected.txt because casino clips are now allowed.
