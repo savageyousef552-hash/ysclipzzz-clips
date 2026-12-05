@@ -39,8 +39,11 @@ SLOTS = ["08:30", "09:15", "10:00", "10:45", "11:30", "12:15", "13:00", "13:45",
 # Marathon mode (the owner's instruction, 2026-12-05): while marathon.txt exists in
 # the repository root, the whole day goes to the four streamers of the joint
 # stream and nobody else. Delete marathon.txt to go back to the normal plan.
-if (ROOT / "marathon.txt").exists():
-    CAPS = {"Jynxzi": 5, "StableRonaldo": 5, "LosPollosTV": 5, "Joe Bartolozzi": 5}
+# It ends by itself: from MARATHON_END on, the normal plan is back even if the
+# file is still there (the owner asked on 2026-12-05 for one week).
+MARATHON_END = datetime.date(2026, 12, 12)
+if (ROOT / "marathon.txt").exists() and datetime.date.today() < MARATHON_END:
+    CAPS = {"Jynxzi": 8, "StableRonaldo": 8, "LosPollosTV": 8, "Joe Bartolozzi": 8}
     OTHER_CAP = 0
     OTHER_TOTAL = 0
 LEAD_MINUTES = 25   # TikTok needs a scheduled time at least 15 minutes ahead
