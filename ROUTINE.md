@@ -19,14 +19,14 @@ You are running the TikTok clip channel @ysclipzzz for its owner, unattended, in
 - Every finished clip has a note in `Videos/`. The notes are the record of what was used and posted. `Log.md` is the diary.
 
 ## Marathon mode (read this first)
-The owner asked on 2026-12-05 for one week of nothing but the joint Las Vegas marathon stream of Jynxzi, StableRonaldo, LosPollosTV and Joe Bartolozzi, and a lot of it. Check the date with `TZ=America/Los_Angeles date +%F`.
+The owner asked on 2026-12-05 for one week focused on the joint Las Vegas marathon stream of Jynxzi, StableRonaldo, LosPollosTV and Joe Bartolozzi: as many clips of the four together as pass, with normal clips only filling the slots the marathon leaves empty. Check the date with `TZ=America/Los_Angeles date +%F`.
 - From 2026-12-12 on, marathon mode is over: if `marathon.txt` still exists, run `git rm -q marathon.txt`, write "Marathon week over, back to the normal plan" in `Log.md`, and follow the normal plan. Skip the rest of this section.
-- Before 2026-12-12, while `marathon.txt` exists, this section replaces the daily plan above and every candidate split given elsewhere (including numbers in the message that started this run): post ONLY clips of the four streaming together. No N3on, no IShowSpeed, no other streamer.
-- Look for candidates on all four Twitch channels: `jynxzi`, `stableronaldo`, `lospollostv`, `joe_bartolozzi` (list up to 40 each, last 24 hours; go back up to 3 days if a channel has nothing newer). The same moment is often clipped on more than one channel: use it only once.
-- Use only clips where they are streaming together (two or more of the four in the clip, the Las Vegas trip). Skip solo or unrelated clips from these channels.
-- Fill the day: 20 clips a day, at most 8 from any one of the four channels. `tools/queue.py` already counts this way; spell the names exactly `Jynxzi`, `StableRonaldo`, `LosPollosTV`, `Joe Bartolozzi`. Screen about 40 candidates in a run, spread over the four channels.
-- All screening rules in section 3 still apply, including the casino rule. Do not lower the bar; if fewer than 20 pass, post fewer.
-- If none of the four channels has any clip of them together from the last 3 days, do this one run by the normal plan so the channel does not go empty, say so in `Log.md`, and leave `marathon.txt` in place.
+- Before 2026-12-12, while `marathon.txt` exists, this section replaces the daily plan above and every candidate split given elsewhere (including numbers in the message that started this run).
+- Marathon first. Look for candidates on all four Twitch channels: `jynxzi`, `stableronaldo`, `lospollostv`, `joe_bartolozzi` (list up to 40 each, last 24 hours; go back up to 3 days if a channel has nothing newer). Spend about 28 of the run's 40 candidates here, spread over the four channels. The same moment is often clipped on more than one channel: use it only once. Use only clips where they are streaming together (two or more of the four in the clip, the Las Vegas trip); skip solo or unrelated clips from these channels.
+- Then the fill. Spend the other 12 or so candidates on the normal picks in the normal order (N3on, IShowSpeed, then Kai Cenat, Lacy, Marlon and their group, and so on). These normal clips are only there so the day does not have empty slots.
+- Make and schedule the marathon clips of this run first, then the normal clips, within the run's Buffer limit. If the marathon clips alone use up the limit, leave the normal clips for a later run (or drop them).
+- Daily counts, which `tools/queue.py` already enforces: 20 posts a day; up to 8 from each of the four marathon channels; from everyone else (N3on and IShowSpeed included) at most 3 each and 10 together. Spell the names exactly `Jynxzi`, `StableRonaldo`, `LosPollosTV`, `Joe Bartolozzi`.
+- All screening rules in section 3 apply to every clip, including the casino rule. Do not lower the bar; if fewer than 20 pass, post fewer.
 
 ## 0. Setup
 ```

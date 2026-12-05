@@ -40,15 +40,17 @@ SLOTS = ["00:15", "01:30", "02:45", "04:00", "05:15", "06:30", "07:30", "08:30",
          "14:30", "15:15", "16:00", "16:45", "17:30", "18:15", "19:00", "19:45",
          "20:30", "21:15", "22:00", "22:45", "23:30"]
 # Marathon mode (the owner's instruction, 2026-12-05): while marathon.txt exists in
-# the repository root, the whole day goes to the four streamers of the joint
-# stream and nobody else. Delete marathon.txt to go back to the normal plan.
+# the repository root, the four streamers of the joint stream come first and
+# everyone else only fills what they leave empty. Delete marathon.txt to go back to the normal plan.
 # It ends by itself: from MARATHON_END on, the normal plan is back even if the
 # file is still there (the owner asked on 2026-12-05 for one week).
 MARATHON_END = datetime.date(2026, 12, 12)
 if (ROOT / "marathon.txt").exists() and datetime.date.today() < MARATHON_END:
     CAPS = {"Jynxzi": 8, "StableRonaldo": 8, "LosPollosTV": 8, "Joe Bartolozzi": 8}
-    OTHER_CAP = 0
-    OTHER_TOTAL = 0
+    # Everyone else (N3on and IShowSpeed included) only fills the slots the
+    # marathon leaves empty: up to 3 a day each, 10 a day together.
+    OTHER_CAP = 3
+    OTHER_TOTAL = 10
 LEAD_MINUTES = 25   # TikTok needs a scheduled time at least 15 minutes ahead
 
 
