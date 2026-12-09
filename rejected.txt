@@ -1831,3 +1831,42 @@
 2026-12-09 | https://www.twitch.tv/jasontheween/clip/MistyJollyQueleaYouDontSay-j3KdQJG8cGEKi6p1 | room talk with profanity subtitles
 2026-12-09 | https://www.twitch.tv/silky/clip/ClumsyCheerfulPiePartyTime-EBMKk48h4dzgUQZs | talk unclear without sound, censored swear subtitle
 2026-12-09 | https://www.twitch.tv/2xrakai/clip/ObliviousGloriousAsteriskHoneyBadger-8a0BbobnC21Dr99- | dark car talk, nothing to see without sound
+2026-12-08 | https://www.twitch.tv/lospollostv/clip/CrypticHealthyNoodleBIRB-mkDe8Cnb9cd7SAgM | Los solo home talk, not marathon
+2026-12-08 | https://www.twitch.tv/lospollostv/clip/GracefulAliveWebBibleThump-ETlPfoQDeVE2dXtT | Los solo home talk, not marathon
+2026-12-08 | https://www.twitch.tv/lospollostv/clip/RoughPoorTruffleKAPOW-BHPxic7ESCBeUZ1X | Los reading tweets, shirtless pics, not marathon
+2026-12-08 | https://www.twitch.tv/lospollostv/clip/GloriousEnchantingHareNinjaGrumpy-lKE1Ld3eKGaMMIMS | Los solo quiz game, not marathon
+2026-12-08 | https://www.twitch.tv/lospollostv/clip/MotionlessGrotesquePastaTBTacoRight-i_H0EvNjQvaOEVrw | Los watching TikToks, not marathon
+2026-12-08 | https://www.twitch.tv/lospollostv/clip/SincereFancyWrenBCWarrior-lwxO5TuNplj9nRgF | Los reading tweets, profanity subtitle
+2026-12-08 | https://www.twitch.tv/lospollostv/clip/AlertPuzzledBisonCorgiDerp-D3q0EXVKp8YGqPXU | Los watching other videos, not marathon
+2026-12-08 | https://www.twitch.tv/lospollostv/clip/FairMushySandpiperCharlietheUnicorn-N7RQ-cpgGJpL18ln | Los rewatching posted hot tub moment
+2026-12-08 | https://www.twitch.tv/joe_bartolozzi/clip/KindPeacefulGarbageTheThing-Cp6MpPF8ew2aEqut | Joe solo home talk about alcohol
+2026-12-08 | https://www.twitch.tv/joe_bartolozzi/clip/BlushingTangentialTrayVoteNay-mdEnDmNpmQTE3bUA | Joe solo home talk
+2026-12-08 | https://www.twitch.tv/joe_bartolozzi/clip/ShinyEnergeticOxBCWarrior-QQRyzkUFr0Vu3Qsu | Joe solo home talk
+2026-12-08 | https://www.twitch.tv/joe_bartolozzi/clip/SnappyEnticingKangarooSmoocherZ-r2ijs34Cu0Fk1AeA | Joe solo game, not marathon
+2026-12-08 | https://www.twitch.tv/joe_bartolozzi/clip/AbstruseSingleCurrySoBayed-W14uUVHAYbPgKhnP | Joe solo GTA, violence
+2026-12-08 | https://www.twitch.tv/joe_bartolozzi/clip/FastRockyBaguettePJSugar-eMiDkjrBC-_wCzRV | Joe solo home talk
+2026-12-08 | https://www.twitch.tv/joe_bartolozzi/clip/ClearGrotesqueMallardBudStar-WjS87Ok1ecHogu3N | Joe solo GTA cutscene, murder subtitle
+2026-12-08 | https://www.twitch.tv/stableronaldo/clip/AliveRamshacklePelicanKeepo-KFBBoPMO7h217kxP | Ron solo home talk
+2026-12-08 | https://www.twitch.tv/stableronaldo/clip/AffluentTrustworthyPrariedogVoHiYo-z2l-08ETY3bq7Avk | Ron LA IRL, not marathon, nothing clear
+2026-12-08 | https://www.twitch.tv/stableronaldo/clip/SpikySincerePancakeKAPOW-f2QyDMU0v8S2Pe6a | Ron LA IRL, ethnic remarks in subtitles/chat
+2026-12-08 | https://www.twitch.tv/stableronaldo/clip/SpookySingleSmoothieUncleNox-OItH0tJDrpUSSXHP | Ron car talk, not marathon
+2026-12-08 | https://www.twitch.tv/stableronaldo/clip/IntelligentTriumphantMangetoutMVGame-JeKI_OnLkpImH1XW | Ron solo Fortnite, not marathon
+2026-12-08 | https://www.twitch.tv/stableronaldo/clip/TenuousMuddyJaguarSaltBae-mcIK2Ux4BKa1_Bzm | Ron spectating Fortnite, not marathon
+2026-12-08 | https://www.twitch.tv/stableronaldo/clip/ArborealEagerLattePoooound-gjzpwXYaKXACNMxn | Ron solo home talk
+2026-12-08 | https://www.twitch.tv/jynxzi/clip/ObliviousAthleticDragonKappaWealth-pbWQitKAtN4nncuE | Jynxzi solo Siege, not marathon
+2026-12-08 | https://www.twitch.tv/jynxzi/clip/NastyGentleCakeDxAbomb-Y4gDKvqpj9v0-wOW | Jynxzi solo Siege, not marathon
+2026-12-08 | https://www.twitch.tv/jynxzi/clip/GoodSullenHorseradishBigBrother-1J2KQ2_uQXlOCCFS | Jynxzi solo Siege replay, not marathon
+2026-12-08 | https://www.twitch.tv/jynxzi/clip/AmazonianGrotesqueSquirrelDxAbomb-lp2bKG4GFhgrjIIE | Jynxzi Twitch recap, not marathon
+2026-12-08 | https://www.twitch.tv/jynxzi/clip/MistyPluckyJamPlanking-ABq7hFCury01Ga7I | Jynxzi solo Siege, not marathon
+2026-12-08 | https://www.twitch.tv/jynxzi/clip/EasyVastEyeballPJSalt-dZuZyC0DOKbqXL4n | Jynxzi solo Siege, not marathon
+2026-12-08 | https://kick.com/n3on/clips/clip_01M9AAF7WV0SAN89V9KSPSPJE4 | posing in studio, nothing happening
+2026-12-08 | https://kick.com/n3on/clips/clip_01M9B97YWHWV5R834111SFRZA0 | party bus sitting, nothing happening
+2026-12-08 | https://www.twitch.tv/ishowspeed/clip/WildOptimisticOcelotSoonerLater-Q7VLcIpovfOPy5iM | produced shoe promo video
+2026-12-08 | https://www.twitch.tv/kaicenat/clip/PatientLaconicBasenjiDBstyle-krNSBtZY_h_6wBCw | GTA store robbery in smoke shop with hookahs
+2026-12-08 | https://www.twitch.tv/kaicenat/clip/GracefulBlueMushroomTriHard-GIq8jISkNBBeGoL_ | solo talk
+2026-12-08 | https://www.twitch.tv/kaicenat/clip/HonorableSnappyDiamondSoBayed-3FWIxKNqDq7xs_nx | solo talk
+2026-12-08 | https://www.twitch.tv/lacy/clip/VastConcernedChickpeaANELE-D-1_LpOcnZ9T-UeT | car talk, unclear without sound
+2026-12-08 | https://www.twitch.tv/jasontheween/clip/ZealousInnocentCurlewJKanStyle-wsfPFjJUw6nbfIA8 | museum walk, nothing happening
+2026-12-08 | https://www.twitch.tv/jasontheween/clip/AssiduousHandsomeVanillaAMPEnergyCherry-q-RhMjdPBrKOiM1E | hotel lobby talk, profanity in chat
+2026-12-08 | https://www.twitch.tv/silky/clip/OriginalAlluringSamosaWutFace-2Z4nmwGTT_TEBO3k | street walk talk, N-word in chat
+2026-12-08 | https://www.twitch.tv/silky/clip/CaringFrailStinkbugSMOrc-XchSAyZKjW9dvnpS | Fortnite running, nothing happening
