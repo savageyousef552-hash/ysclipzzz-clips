@@ -1,3 +1,0 @@
-Marathon mode is ON (set by the owner on 2026-12-05) and ends by itself on 2026-12-12.
-Clips of Jynxzi, StableRonaldo, LosPollosTV and Joe Bartolozzi streaming together come first; normal clips only fill the slots left empty.
-See the section "Marathon mode" in ROUTINE.md. Deleting this file returns everything to the normal plan sooner.
