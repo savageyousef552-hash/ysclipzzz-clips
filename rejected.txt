@@ -4075,3 +4075,39 @@
 2026-12-18 | https://www.twitch.tv/xqc/clip/ObeseFancyMouseAliens-s55C-g0I4bg0_a1t | browsing a post, little happening
 2026-12-18 | https://www.twitch.tv/fanum/clip/EphemeralColdbloodedBurritoMikeHogu-d0ST7rgTPJpNCIDd | diner talk, slur in chat
 2026-12-18 | https://www.twitch.tv/agent00/clip/AssiduousHappyBarracudaBibleThump-DgMq8PBv0rIRsn-9 | produced trailer playback, censored subtitle, slur in chat
+2026-12-18 | https://www.twitch.tv/jynxzi/clip/EsteemedClumsyHorseradishWholeWheat-dK5oDUo4MOJbbgJ_ | R6 round, profanity subtitle
+2026-12-18 | https://www.twitch.tv/jynxzi/clip/OutstandingCrypticTildeEagleEye-5DiIcv5UjedYCvkO | chess with reactions, no clear outcome without sound
+2026-12-18 | https://www.twitch.tv/jynxzi/clip/ColdLongPigeonNerfBlueBlaster-EoZnm5MeEs86m1Yu | OBS talk
+2026-12-18 | https://www.twitch.tv/jynxzi/clip/LaconicPuzzledKittenYouWHY-qQVvvZG-FHJ16_QN | R6 map ban menus
+2026-12-18 | https://www.twitch.tv/jynxzi/clip/ColorfulSpineyTurtleCoolStoryBob-1_eai9AhW6PZvmX6 | R6 round, little happens
+2026-12-18 | https://www.twitch.tv/jynxzi/clip/ArborealRoundHumanGingerPower-AFwTPtvjNYD09jf4 | chess talk, little happens
+2026-12-18 | https://www.twitch.tv/ishowspeed/clip/SparklingSuccessfulNightingalePJSugar-MhHR4x_rK2-1WGxu | stream intro, seated
+2026-12-18 | https://www.twitch.tv/ishowspeed/clip/CarefulFamousKaleRickroll-NmZkz4MIABX9NN65 | dark GTA VI game playback
+2026-12-18 | https://www.twitch.tv/ishowspeed/clip/CredulousCovertPlumCeilingCat-RkzEmDjYVMUCpSFa | dark Zelda dungeon
+2026-12-18 | https://www.twitch.tv/ishowspeed/clip/PlumpConsiderateAlpacaDxCat-z-3O35R9K5pELpfk | Zelda game over, dark
+2026-12-18 | https://www.twitch.tv/ishowspeed/clip/SmilingBadPresidentDBstyle-h_VITIWXdONB73xD | produced video playback
+2026-12-18 | https://www.twitch.tv/ishowspeed/clip/BlushingQuaintMarrowTebowing-MT0wQYMm7cg3URzK | dark Zelda, little reaction
+2026-12-18 | https://www.twitch.tv/kaicenat/clip/HilariousSquareKalePipeHype-nBz1RtI_j4iCsMTB | seated, little happens
+2026-12-18 | https://www.twitch.tv/kaicenat/clip/IncredulousFastPotWTRuck-Bo6202mM0jLP22nC | seated talk
+2026-12-18 | https://www.twitch.tv/kaicenat/clip/PlacidSmellyCasetteMrDestructoid-w5Z6dF4tkXAl_WSo | old Avengers stream moment, near duplicate of posted cast clips, crude chat
+2026-12-18 | https://www.twitch.tv/kaicenat/clip/ScaryAltruisticHorseOpieOP-MpuwjlRgB9kOmZbH | near duplicate of posted Ray watch gift
+2026-12-18 | https://www.twitch.tv/lacy/clip/SpeedyPlausibleRadishBleedPurple-nGa7xCZ_BhpUD4fm | distant basketball
+2026-12-18 | https://www.twitch.tv/lacy/clip/AbstemiousGentleRedpandaResidentSleeper-8sLqP7oXImpZZxZi | distant basketball
+2026-12-18 | https://www.twitch.tv/lacy/clip/SplendidSilkyDugongBibleThump-X4wJzLLQ6tSKrwsC | gift opening, little visible
+2026-12-18 | https://www.twitch.tv/marlon/clip/WildCaringTubersShazBotstix-AEKzdbbtg0XT3OiO | seated talk
+2026-12-18 | https://www.twitch.tv/marlon/clip/OnerousWiseSmoothieBIRB-tLAFu-9gY5Ld8-1X | night basketball, little happens
+2026-12-18 | https://www.twitch.tv/marlon/clip/HeadstrongBloodyJayCoolStoryBob-jcNeXpZI6AlYlEIL | censored crude subtitle
+2026-12-18 | https://www.twitch.tv/stableronaldo/clip/MoistGorgeousTroutTwitchRPG-DB9hZYB5k6j9z_Rn | Fortnite, profanity in chat
+2026-12-18 | https://www.twitch.tv/stableronaldo/clip/ShySpotlessAlfalfaBCWarrior-8qjC5BAI2U1KEXG4 | crude subtitle
+2026-12-18 | https://www.twitch.tv/stableronaldo/clip/TriangularGeniusVanillaLeeroyJenkins-JtkgaCIKNydOYUqp | ski fall, person down
+2026-12-18 | https://www.twitch.tv/jasontheween/clip/TalentedPowerfulConsoleAllenHuhu-0503AakiIfYl4IBX | Fortnite, slur in chat
+2026-12-18 | https://www.twitch.tv/jasontheween/clip/HyperSpunkyHarePermaSmug-6JPb1dUF3Wn87cxW | seated talk, tweet browsing
+2026-12-18 | https://www.twitch.tv/silky/clip/ConcernedPreciousSpaghettiBloodTrail-tthVcyERVV1INHPZ | slur in chat
+2026-12-18 | https://www.twitch.tv/silky/clip/PhilanthropicSuaveCasetteTinyFace-K4sMbs72DuhYOUtp | Fortnite, little happens
+2026-12-18 | https://www.twitch.tv/joe_bartolozzi/clip/AbrasiveVainYogurtSeemsGood-_ICs2RXeHsDFa_e_ | dark horror game
+2026-12-18 | https://www.twitch.tv/joe_bartolozzi/clip/ObliviousPleasantNightingaleNerfRedBlaster-ShsKfdHDdHuVlnrc | dark horror game
+2026-12-18 | https://www.twitch.tv/2xrakai/clip/StormySpunkyGaurPoooound-vf5MMb62OcjgUUDG | dark, censored subtitle, possible minor
+2026-12-18 | https://www.twitch.tv/caseoh_/clip/ExcitedMuddyAmazonDerp-iYpmhfUIlUyYgiT2 | dark horror, death screen
+2026-12-18 | https://www.twitch.tv/caseoh_/clip/MoralRealWasabiBlargNaut-6A-5Q85bEVkzYSLu | cookie icing game, little reaction
+2026-12-18 | https://www.twitch.tv/caseoh_/clip/TangentialRespectfulTardigradeBCWarrior-tTXgzi22_C4c5fKJ | pause menu, little happens
+2026-12-18 | https://www.twitch.tv/xqc/clip/AssiduousOutstandingThymePhilosoraptor-uGkHpGkmYDme4A-i | desktop browsing
