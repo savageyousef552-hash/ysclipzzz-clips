@@ -4460,3 +4460,38 @@
 2026-12-20 | https://www.twitch.tv/caseoh_/clip/CoweringKnottyPenguinPicoMause-XVdJJxCFnBoft_xF | watching another broadcast, gore
 2026-12-20 | https://www.twitch.tv/xqc/clip/StupidCrazyKangarooSoBayed-voc-cTOA27iLeJ5o | game over screen, little reaction
 2026-12-20 | https://www.twitch.tv/fanum/clip/SuccessfulComfortableSandwichDoubleRainbow-313N6fh7F8BjeXcj | seated group talk
+2026-12-20 | https://www.twitch.tv/jynxzi/clip/BlueHedonisticSpaghettiMVGame-yPvWoB5eyd16cPC6 | chess with little happening
+2026-12-20 | https://www.twitch.tv/jynxzi/clip/ClumsyStormyGazelleMikeHogu-vhN-_kD28UzQsDLi | quiz game, seated talk
+2026-12-20 | https://www.twitch.tv/jynxzi/clip/SpineyThankfulPeanutPipeHype-4aQRMJVxwCAmGE2i | R6 lobby and prep, little happening
+2026-12-20 | https://www.twitch.tv/jynxzi/clip/GoldenKnottyTruffleBibleThump-aRM8BIpU-qlX4C7N | chess with censored subtitle, no clear outcome
+2026-12-20 | https://www.twitch.tv/jynxzi/clip/FamousEsteemedBeanWOOP-_kdZK80bsDHdI2Ac | R6 prep round, little happening
+2026-12-20 | https://www.twitch.tv/jynxzi/clip/DeliciousChillyShieldMcaT-33P-RvjkBSCqx8J- | R6 round with no clear outcome, reacting to another clip
+2026-12-20 | https://www.twitch.tv/ishowspeed/clip/AwkwardVainHamRickroll-JU7RAVk7CYSXLaeh | produced shoe promo video
+2026-12-20 | https://www.twitch.tv/ishowspeed/clip/JazzyObliqueJayLitty-NYIu0KMaDBRLVRy7 | produced promo video
+2026-12-20 | https://www.twitch.tv/ishowspeed/clip/HeartlessFantasticCookieTheThing-XCxdEebyoebFXEFQ | dark GTA VI sneaking, little happening
+2026-12-20 | https://www.twitch.tv/ishowspeed/clip/SuccessfulSpeedyOctopusDatBoi-Gj6uvv8TyQu6VBbk | spectating Fortnite, little happening
+2026-12-20 | https://www.twitch.tv/ishowspeed/clip/SmilingNastySpiderTheRinger-vJNd7LAC7DaY5I-e | GTA VI shootout with blood, drug mission text
+2026-12-20 | https://www.twitch.tv/kaicenat/clip/TrappedEphemeralBeanTwitchRPG-taFxEaBPaGWMcHFl | trying on glasses, little happening
+2026-12-20 | https://www.twitch.tv/kaicenat/clip/VainGracefulCrowNomNom-gl5xjgv7WY_WEBmq | rap battle with violent lyrics
+2026-12-20 | https://www.twitch.tv/kaicenat/clip/EntertainingTiredGazelleRlyTho-zrhH28Cet16-XqA0 | crowded gift opening, unclear
+2026-12-20 | https://www.twitch.tv/lacy/clip/SmellyAbnegateWalletDogFace-oxwWJ9VTVbBeQFu8 | Costco walk with staff, unclear
+2026-12-20 | https://www.twitch.tv/lacy/clip/ElatedAuspiciousGuanacoTakeNRG-KEDDTSxhVqUtsBwP | store walk and talk
+2026-12-20 | https://www.twitch.tv/marlon/clip/SneakySlipperyHedgehogKappaWealth-MBK-M7c4XNU6mqSb | hallway walk, nothing happens
+2026-12-20 | https://www.twitch.tv/marlon/clip/TawdryAmazonianOysterOSkomodo-RTsjtzKkkpM_ZCbw | basketball stoppage, nothing happens
+2026-12-20 | https://www.twitch.tv/marlon/clip/BashfulFunnyKathyBigBrother-b4JtgUG2ja828Rud | seated talk
+2026-12-20 | https://www.twitch.tv/stableronaldo/clip/FamousStormyRedpandaJKanStyle-QhLX8t2R8BU4DybH | seated talk, profanity subtitle
+2026-12-20 | https://www.twitch.tv/stableronaldo/clip/GiftedTallKiwiStoneLightning-4EpW67Hgu_VyEWwv | browsing X, profanity subtitle
+2026-12-20 | https://www.twitch.tv/stableronaldo/clip/MoldyStupidWalletKappa-PGs9BsiHqljvcR0p | roof sled too close to the posted one, rude chat
+2026-12-20 | https://www.twitch.tv/jasontheween/clip/OriginalAgitatedMartenPicoMause-RmgfFOJ7DwZob0VG | snowball handing, no clear throw
+2026-12-20 | https://www.twitch.tv/jasontheween/clip/HomelyPatientEagleVoteNay-8IUGiKnApWWd0DuR | insole swap unclear without sound
+2026-12-20 | https://www.twitch.tv/jasontheween/clip/LittleHumbleWalrusVoteYea-7MaxluxxO1hZB2C_ | seated couch talk
+2026-12-20 | https://www.twitch.tv/silky/clip/InnocentHotBubbleteaDatBoi-GHerfVIECadKXDP- | car talk, rude chat
+2026-12-20 | https://www.twitch.tv/silky/clip/DarlingHelplessPizzaTF2John-nzBdF56HmLEZg_GO | seated talk, censored subtitle
+2026-12-20 | https://www.twitch.tv/lospollostv/clip/ManlyTawdryFerretMikeHogu-r6AC6VliNfmu7M8h | dinner talk, shirtless, drinking
+2026-12-20 | https://www.twitch.tv/joe_bartolozzi/clip/TenuousOddAubergineTBTacoLeft-fXl72y6bIn8KBrbI | shirtless seated talk
+2026-12-20 | https://www.twitch.tv/joe_bartolozzi/clip/FairBlatantDonutKappaWealth-FgMoPXejxguybPGg | Santa costume gestures, nothing without sound
+2026-12-20 | https://www.twitch.tv/2xrakai/clip/FaintShakingVanillaGivePLZ-tUBilmnaP_9CrAGI | browsing a fight thumbnail and Google
+2026-12-20 | https://www.twitch.tv/caseoh_/clip/GracefulResolutePistachioOneHand-WD9tHRmkqs5YlA6W | dark horror, little reaction
+2026-12-20 | https://www.twitch.tv/caseoh_/clip/ApatheticRefinedLardRlyTho-QLyBkGo5axN4xltG | watching TV ads
+2026-12-20 | https://www.twitch.tv/xqc/clip/SolidPluckyCheetahDxCat-WGOlqmXG90xEC657 | browsing Tetris pages
+2026-12-20 | https://www.twitch.tv/fanum/clip/MotionlessImportantBubbleteaStoneLightning-_OtzeAI03pq_-ygo | walking around a room, unclear
