@@ -5130,3 +5130,39 @@
 2026-12-23 | https://www.twitch.tv/caseoh_/clip/CulturedDistinctRadishNotATK-xg39E8OvO-xWCnI1 | dashboard screen
 2026-12-23 | https://www.twitch.tv/xqc/clip/PerfectMoralBaboonDBstyle-zdYxfmmsuaKhE8WT | AI game screen
 2026-12-23 | https://www.twitch.tv/fanum/clip/PhilanthropicStrongCourgetteDoubleRainbow-UoLb0Fq4iQ48TuKi | unclear bench talk
+2026-12-23 | https://www.twitch.tv/jynxzi/clip/SmoothPlausibleBubbleteaKlappa-hKuCcOMHRRrxPFxV | R6 gameplay, nothing clear without sound
+2026-12-23 | https://www.twitch.tv/jynxzi/clip/ColorfulFrozenMageOpieOP-DcslmmZ7rCWIs-NY | R6 custom game lobby menus
+2026-12-23 | https://www.twitch.tv/jynxzi/clip/CleverMoralBaconPipeHype-wbaPQz7fAt68RENT | chess
+2026-12-23 | https://www.twitch.tv/jynxzi/clip/StrangeObesePeppermintKappaClaus-VotgPqo054PgkYfr | R6 operator menus and talk
+2026-12-23 | https://www.twitch.tv/jynxzi/clip/SwissCrowdedPotatoNotLikeThis-bsqF3J8-BLD2b4Hg | phone tweet, OBS screen, chess
+2026-12-23 | https://www.twitch.tv/jynxzi/clip/ThankfulTenuousToadPrimeMe-jupN6rNkUdsFU4VM | R6 round with blood splatter
+2026-12-23 | https://www.twitch.tv/ishowspeed/clip/TardyDistinctGorillaPogChamp-Vg7VNA2a1VTgqRgb | seated talk to camera, needs audio
+2026-12-23 | https://www.twitch.tv/ishowspeed/clip/TalentedTrustworthyWoodcockPJSalt-uFS70Xh7LXidX685 | GTA VI save menu, needs audio
+2026-12-23 | https://www.twitch.tv/ishowspeed/clip/AttractiveSarcasticGalagoSoonerLater-kfz6xT-_Bl8PypRv | stream starting soon screen
+2026-12-23 | https://www.twitch.tv/ishowspeed/clip/PowerfulSuccessfulSkunkTheRinger-_sEKOyIOnnufqSDX | GTA VI arrest pinned on ground, profanity subtitle
+2026-12-23 | https://www.twitch.tv/ishowspeed/clip/ShyVenomousMarjoramOMGScoots-rzrCmCdImtbzRgg4 | seated, nothing happens
+2026-12-23 | https://www.twitch.tv/ishowspeed/clip/SmallPoorChinchillaSuperVinlin-ud0c1FhU437Uf0sc | GTA VI pause menu
+2026-12-23 | https://www.twitch.tv/kaicenat/clip/RelentlessBlazingSoybeanRickroll-4EC2158JB8WSnS4G | someone falls and lies on court
+2026-12-23 | https://www.twitch.tv/kaicenat/clip/CleanGoodFloofTriHard-vQrl14I6AN-XWrK0 | silly string spray in a restaurant, unclear
+2026-12-23 | https://www.twitch.tv/kaicenat/clip/TolerantAstuteBananaPJSugar-hIOsZLnzzwyjNVOb | Walmart walk with strangers and kids
+2026-12-23 | https://www.twitch.tv/lacy/clip/PoliteSplendidNightingaleWoofer-b1GNZ1mMYDJ3AT1B | fan meet with a minor
+2026-12-23 | https://www.twitch.tv/lacy/clip/DrabMotionlessWorm4Head-IYTXfRoxQClMSph3 | autograph signing, needs audio
+2026-12-23 | https://www.twitch.tv/marlon/clip/AgreeableEndearingButterAMPTropPunch-U9bIaNzZ8OYfIOCC | distant gym broadcast basketball
+2026-12-23 | https://www.twitch.tv/marlon/clip/ElegantPopularLarkAsianGlow-09mtYFdtiHbaRg9s | distant basketball, rude chat
+2026-12-23 | https://www.twitch.tv/stableronaldo/clip/EsteemedBrightCarrotBIRB-8UDoiDcL-ece52HS | card shop talk, needs audio
+2026-12-23 | https://www.twitch.tv/stableronaldo/clip/MuddyBreakableBeeDoubleRainbow-Qc4tZ6Troz90dKU1 | chat screen talk
+2026-12-23 | https://www.twitch.tv/stableronaldo/clip/ExcitedHotWhaleBrainSlug-gbmYMucgKmY7kWpa | card shop talk, needs audio
+2026-12-23 | https://www.twitch.tv/jasontheween/clip/BigTriangularPhoneJKanStyle-tDk7E5WdceWNkAol | video call with profanity subtitle
+2026-12-23 | https://www.twitch.tv/jasontheween/clip/KitschyTameTapirFeelsBadMan--8UTwfTiCn5_o7OU | car talk
+2026-12-23 | https://www.twitch.tv/jasontheween/clip/DepressedCloudyJellyfishAllenHuhu-p_RdjPu6eLiSwSu7 | blindfold cooking, unclear without sound
+2026-12-23 | https://www.twitch.tv/silky/clip/RepleteBreakableBibimbapLeeroyJenkins-Bi-5fEEr1TjYu-17 | seated talk, slur in chat
+2026-12-23 | https://www.twitch.tv/lospollostv/clip/OutstandingRelievedApeCclamChamp-4sEIhxI6usyUhW70 | AI video call
+2026-12-23 | https://www.twitch.tv/lospollostv/clip/BluePluckyYogurtTinyFace-XPWpaF14t65YvYDa | watching a video call
+2026-12-23 | https://www.twitch.tv/joe_bartolozzi/clip/FreezingZealousPlumageFloof-C6Bj44kzJgIE_NC6 | seated talk
+2026-12-23 | https://www.twitch.tv/joe_bartolozzi/clip/AlertSilkyStinkbugBlargNaut-EhZszDz3TndDj5PF | watching a horror movie
+2026-12-23 | https://www.twitch.tv/2xrakai/clip/TacitPeppyCiderSSSsss-h4oIB7tP6IWbCg81 | dark car talk, nothing visible
+2026-12-23 | https://www.twitch.tv/2xrakai/clip/ConfidentBlitheBatPermaSmug-eH4X3dDnOUIumcm8 | lie detector with sexual subtitle
+2026-12-23 | https://www.twitch.tv/caseoh_/clip/MoldyPoliteLocustPrimeMe-j6b-mUzow5d1lEE4 | someone else's dashcam video
+2026-12-23 | https://www.twitch.tv/caseoh_/clip/DelightfulDeliciousWasabiRaccAttack-t7Hn36YIB-xvfqpY | game walking, nothing clear
+2026-12-23 | https://www.twitch.tv/xqc/clip/BlindingPopularDragonTTours-IU1LVMMFi5OD9qkD | AI coding screen
+2026-12-23 | https://www.twitch.tv/fanum/clip/PiercingInquisitiveStarHotPokket-a_RShrg9d7ZrF-0- | car talk
