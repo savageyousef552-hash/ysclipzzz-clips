@@ -5271,3 +5271,31 @@
 2026-12-24 | https://www.twitch.tv/fanum/clip/BlindingEnergeticWolfOMGScoots-2rte8jrAyTvz8ZkG | room, nothing clear
 2026-12-24 | https://www.twitch.tv/agent00/clip/BadTriangularMeatloafArgieB8-FpWCwZ_aj1c-2__6 | store talk, censored profanity, nothing clear
 2026-12-24 | https://www.twitch.tv/plaqueboymax/clip/ThoughtfulLightPeanutDoritosChip-BgHKt9X1Kj4xn5U- | football broadcast and web screens
+2026-12-24 | https://www.twitch.tv/jynxzi/clip/SecretiveExcitedHeronImGlitch-nJkblspz2ernSc2o | chess
+2026-12-24 | https://www.twitch.tv/jynxzi/clip/SavageFineBulgogiSMOrc-TdGxROZNjdepjWwC | chess
+2026-12-24 | https://www.twitch.tv/jynxzi/clip/ObliqueDeadChickpeaTriHard-khr4rO_cuyIFcE36 | chess
+2026-12-24 | https://www.twitch.tv/jynxzi/clip/SavageEmpathicAirGuitarRaccAttack-UrdTI_2ydbKDZTgR | quiz web game
+2026-12-24 | https://www.twitch.tv/jynxzi/clip/ZanyCautiousTubersTheThing-mGSdQOaKATKWpW_i | quiz web game
+2026-12-24 | https://www.twitch.tv/jynxzi/clip/BlushingWealthyCarabeefTheTarFu-kjt6qW9YLDG6WP-r | YouTube comments screen
+2026-12-24 | https://www.twitch.tv/ishowspeed/clip/PreciousLovelyHareArgieB8-p-jvPfoD3pP57DhI | crowd walk, nothing clear
+2026-12-24 | https://www.twitch.tv/kaicenat/clip/FineDaintyGoblinHotPokket-haPYo-jLoHG75WzB | street strangers, unclear
+2026-12-24 | https://www.twitch.tv/kaicenat/clip/SpineyBrightAxeMoreCowbell-LMshNZDWAgR1aKGI | standing talk
+2026-12-24 | https://www.twitch.tv/kaicenat/clip/ScaryChillyWheelItsBoshyTime-9rNf1RA1benEmobX | store talk, unclear without audio
+2026-12-24 | https://www.twitch.tv/lacy/clip/AuspiciousCleverTraySSSsss-r43DuuPJVhhLjCIp | store talk
+2026-12-24 | https://www.twitch.tv/lacy/clip/ImpossibleSavageChoughPanicVis-PwxdCUVmmptX2iie | standing talk
+2026-12-24 | https://www.twitch.tv/lacy/clip/EntertainingGlamorousSheepShazBotstix-TcwlCP7-gTawN8r_ | snow park with minors, talk
+2026-12-24 | https://www.twitch.tv/stableronaldo/clip/WanderingSpinelessPartridgeBabyRage-Wf69fRMc50JWqx-f | profanity subtitle, car roof
+2026-12-24 | https://www.twitch.tv/stableronaldo/clip/MuddyObliviousBibimbapM4xHeh-YUGijbLPHKoU7U5Z | tweet screen
+2026-12-24 | https://www.twitch.tv/stableronaldo/clip/TallAdorableLocustOneHand-7HsyAvlBsFiRU174 | profanity subtitles
+2026-12-24 | https://www.twitch.tv/jasontheween/clip/StrangeCoweringPanStrawBeary-IOMFemzO8pW17x4v | mall with minors and strangers
+2026-12-24 | https://www.twitch.tv/jasontheween/clip/DignifiedBrightTroutDogFace-YFtcoX4qRdbCJUzU | Google screen
+2026-12-24 | https://www.twitch.tv/silky/clip/FurtiveProductiveWeaselDxCat-PsUrLR1TlDzVFsxf | music video watching, kissing
+2026-12-24 | https://www.twitch.tv/lospollostv/clip/TentativeAgreeableGuanacoKappaRoss-gfhIwqY81qPY0Hzx | seated talk with crude chat
+2026-12-24 | https://www.twitch.tv/lospollostv/clip/CreativeSmokyPicklesTF2John-_oujLltz3VBVATfp | seated talk, drinking, profanity subtitle
+2026-12-24 | https://www.twitch.tv/joe_bartolozzi/clip/AgitatedCarefulTaroPanicVis-Ev0JWhS9rZXmAfkp | 7s shout, nothing clear
+2026-12-24 | https://www.twitch.tv/joe_bartolozzi/clip/FitFreezingWalrusTakeNRG-ekffONwPXGRMND8v | dark video watching
+2026-12-24 | https://www.twitch.tv/2xrakai/clip/OutstandingBlindingCocoaMikeHogu-3zleLgWqgyO8thtN | store talk
+2026-12-24 | https://www.twitch.tv/2xrakai/clip/BrainyCogentStarBuddhaBar-JeKds0fBIDzdWRG7 | seated talk, censored profanity
+2026-12-24 | https://www.twitch.tv/caseoh_/clip/HeadstrongAdventurousRabbitKAPOW-GEpn_efidB-I-ZS3 | horror game kitchen, nothing clear
+2026-12-24 | https://www.twitch.tv/caseoh_/clip/ComfortableAmazonianHornetSoBayed-qduFhAPZXYKhN49e | dark seated
+2026-12-24 | https://www.twitch.tv/fanum/clip/InquisitiveSpookyGoblinSmoocherZ-zQvhPp7M17vml25E | hallway talk
