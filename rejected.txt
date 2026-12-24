@@ -5200,3 +5200,37 @@
 2026-12-23 | https://www.twitch.tv/xqc/clip/SleepyBoringNarwhalDancingBanana-JciBV6FjpnkNTB7Y | AI rocket game, profanity in chat, weak
 2026-12-23 | https://www.twitch.tv/fanum/clip/UninterestedYummyPandaOneHand-xyHi5gaPNJuJ8jz4 | call grid
 2026-12-23 | https://www.twitch.tv/plaqueboymax/clip/CloudyRespectfulScallionANELE-577maYW72H6Q0Vas | watching a video, slur in chat
+2026-12-24 | https://www.twitch.tv/jynxzi/clip/PlumpCleanGarlicHoneyBadger-AbscgDRnJarA1SZa | R6 custom game lobby
+2026-12-24 | https://www.twitch.tv/jynxzi/clip/HeartlessPrettiestButterflyPrimeMe-z1vhANrF6FT8KAv2 | Discord and OBS screens
+2026-12-24 | https://www.twitch.tv/jynxzi/clip/ApatheticAmorphousCurryOhMyDog-PNewosgsfn1p1ymx | R6 scoreboard talk, nothing clear
+2026-12-24 | https://www.twitch.tv/jynxzi/clip/CautiousSucculentSoybeanBrainSlug-MRC7rFrTvvJc7HCD | dashboard talk, green screen, unclear
+2026-12-24 | https://www.twitch.tv/jynxzi/clip/OpenIncredulousFoxKeepo-016-62O_uDH4dIfD | R6 round with blood splatter
+2026-12-24 | https://www.twitch.tv/jynxzi/clip/TentativePlayfulScorpionHassaanChop-7yxQRn0ncYNuoUJQ | R6 replay with blood, menus
+2026-12-24 | https://www.twitch.tv/ishowspeed/clip/TenuousAmericanJaguarOptimizePrime-R67IbpUftMg682P3 | street walk, dog in costume only briefly, nothing clear
+2026-12-24 | https://www.twitch.tv/ishowspeed/clip/PhilanthropicElegantNewtDoubleRainbow-6D5MDAUoiDdXFDN- | seated, nothing visible
+2026-12-24 | https://www.twitch.tv/ishowspeed/clip/FriendlyHumbleTurtleMVGame-c5Y9-SKbnvPPw8UL | GTA VI body on deck, profanity subtitle
+2026-12-24 | https://www.twitch.tv/ishowspeed/clip/FrozenCarefulCakeCopyThis-vqZXV3FVcShywIc2 | anime watching
+2026-12-24 | https://www.twitch.tv/kaicenat/clip/DeadSwissTrollHotPokket-8p5McEg5Mtn9hfoz | mall talk with strangers, needs audio
+2026-12-24 | https://www.twitch.tv/kaicenat/clip/PricklyViscousFiddleheadsNerfRedBlaster-tvDudSvdTcSpwQ9m | street walking
+2026-12-24 | https://www.twitch.tv/kaicenat/clip/FantasticCharmingSquirrelJKanStyle-lSzmtcQe7vx27hi3 | restaurant strangers
+2026-12-24 | https://www.twitch.tv/lacy/clip/FreezingSecretiveNuggetsPeteZarollTie-W1k1TbwqBElQe4Az | fan meet signing, needs audio
+2026-12-24 | https://www.twitch.tv/lacy/clip/RespectfulMuddyMacaroniKevinTurtle-2LUpxtN3IKZ-3hQ5 | minor at fan meet, profanity in chat
+2026-12-24 | https://www.twitch.tv/marlon/clip/PlayfulDoubtfulCardTebowing-YpCunMysxuSC3h7h | censored profanity subtitle
+2026-12-24 | https://www.twitch.tv/marlon/clip/GenerousInquisitiveTigerWow-wpqkM-LOT2UMS5Qh | store hat shopping talk
+2026-12-24 | https://www.twitch.tv/stableronaldo/clip/SteamyFaintLeopardEagleEye-HnhYbfu8Ja5i6KyL | car talk
+2026-12-24 | https://www.twitch.tv/stableronaldo/clip/ProtectiveGoodChowderRickroll-d0EGUT58FQGDucKc | unclear car and street bit
+2026-12-24 | https://www.twitch.tv/stableronaldo/clip/SneakyPhilanthropicNightingaleKeyboardCat-rbExFcj7IKWTUtIT | suggestive Fortnite emote
+2026-12-24 | https://www.twitch.tv/jasontheween/clip/AntsyAcceptableScallionOneHand-XRkU1KxQYYXtbCqB | stranger video chat site
+2026-12-24 | https://www.twitch.tv/jasontheween/clip/BashfulResourcefulBillRlyTho-4t5YnMpLnHfaDZzi | stranger video chat site
+2026-12-24 | https://www.twitch.tv/jasontheween/clip/HilariousResourcefulPartridgeSwiftRage-1RhT8pu8EDqp4kai | stranger video chat site
+2026-12-24 | https://www.twitch.tv/silky/clip/SuccessfulConsiderateDumplingsTakeNRG-1FarI76DSroMp8gI | dark distant basketball
+2026-12-24 | https://www.twitch.tv/lospollostv/clip/PlacidAbrasiveBaguettePupper-WwUtb87Lkjut82hF | quiz web game
+2026-12-24 | https://www.twitch.tv/lospollostv/clip/DullOilyWrenchDogFace-HF-RO16TU9cIXRYA | YouTube browsing
+2026-12-24 | https://www.twitch.tv/joe_bartolozzi/clip/HumbleSpinelessSandstormPipeHype-KOwp87EpRejz9jGd | seated, sexual subtitle
+2026-12-24 | https://www.twitch.tv/joe_bartolozzi/clip/ColdCoyCamelFreakinStinkin-TV1nFZ4ia0SJyDma | 6s shout, nothing clear
+2026-12-24 | https://www.twitch.tv/2xrakai/clip/PolishedVainStorkHassanChop-5cM_09klvqpZx7Qw | store with strangers, unclear
+2026-12-24 | https://www.twitch.tv/2xrakai/clip/GracefulLitigiousCockroachPanicBasket-O1TY2EN6FpqEeby5 | car, unclear
+2026-12-24 | https://www.twitch.tv/caseoh_/clip/GleamingBenevolentPrariedogKippa-Sic0ToShali5fE4E | GTA VI walking
+2026-12-24 | https://www.twitch.tv/xqc/clip/MistyDependableSwordBabyRage-_jLpRtwG0tLFStTm | AI screen
+2026-12-24 | https://www.twitch.tv/fanum/clip/ManlyStrongLaptopRalpherZ-Eq0f0EMLanZFayY1 | standing talk
+2026-12-24 | https://www.twitch.tv/plaqueboymax/clip/SingleSuperToadDoggo-kE9RydxVFIDFboiu | video call, slur in chat
