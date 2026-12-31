@@ -6842,3 +6842,39 @@
 2026-12-31 | https://www.twitch.tv/fanum/clip/IncredulousCrunchyTermiteMVGame-6eSiMHP1sGRFXcpm | shaky, unclear
 2026-12-31 | https://www.twitch.tv/jasontheween/clip/SmoothTastyMeerkatAMPEnergyCherry-6vTkIezO-QyaRgN1 | car talk
 2026-12-31 | https://www.twitch.tv/jasontheween/clip/ConsiderateSpinelessWallabyDansGame-e8kcA0wBxh4Mq13l | car phone talk
+2026-12-31 | https://www.twitch.tv/jynxzi/clip/DarlingRockyPandaSoonerLater-vV9N6k7cOuVedjE4 | phone face filter talk, nothing clear
+2026-12-31 | https://www.twitch.tv/jynxzi/clip/ElegantHonorableTardigradeMikeHogu-NN3beGczVvBYlLc6 | crude answer in word game
+2026-12-31 | https://www.twitch.tv/jynxzi/clip/HomelyFriendlyYakinikuOSsloth-CMwE5txLDpzQK4t7 | chess with nothing clear
+2026-12-31 | https://www.twitch.tv/jynxzi/clip/ThirstyUgliestGorillaWow-JWwcLZJJJzAuIQ2_ | chess with nothing clear
+2026-12-31 | https://www.twitch.tv/jynxzi/clip/RelievedAdventurousMoonGrammarKing-FA8czMb3lmCrlHx6 | chess analysis with nothing clear
+2026-12-31 | https://www.twitch.tv/ishowspeed/clip/MotionlessBeautifulBeanFrankerZ-Kyxe59CKKHToudkk | shoe brand promo video
+2026-12-31 | https://www.twitch.tv/ishowspeed/clip/CalmPeacefulHerbsBabyRage-E_nSwmYhBZoZicGB | GTA robbing and beating an old man
+2026-12-31 | https://www.twitch.tv/ishowspeed/clip/GoldenResoluteFloofBigBrother-hNfWhcm70535bi1i | produced shoe promo video
+2026-12-31 | https://www.twitch.tv/ishowspeed/clip/TallCrunchyVultureSmoocherZ-VFweRt4rTkMTw7kM | GTA shooting with blood
+2026-12-31 | https://www.twitch.tv/ishowspeed/clip/BreakableCuriousThymeCurseLit-kD6LJGtdk1BtaEC- | GTA torture scene, gore
+2026-12-31 | https://www.twitch.tv/ishowspeed/clip/MildGorgeousMinkTBTacoRight-34qcntngT3vDS_MY | GTA torture scene, gore
+2026-12-31 | https://www.twitch.tv/kaicenat/clip/ImpartialMuddyCheeseFailFish-jha616dgT5O_1tWL | indoor pyrotechnics, possible dangerous act
+2026-12-31 | https://www.twitch.tv/kaicenat/clip/FrigidSucculentShrewFloof-UIzbw8oEKBGHukLp | reading a letter, nothing clear
+2026-12-31 | https://www.twitch.tv/kaicenat/clip/ScrumptiousInnocentTardigradeBCWarrior-HmNRomVeqhskV5rQ | older Marvel event footage (17.21M)
+2026-12-31 | https://www.twitch.tv/lacy/clip/ExuberantFitBaconDancingBanana-WRJZ6xiE2sOoiYwD | TikTok browsing
+2026-12-31 | https://www.twitch.tv/lacy/clip/PeacefulSpicyCheetahDxAbomb-GUhH6C4GBCVVpiRi | TikTok browsing, crude comments
+2026-12-31 | https://www.twitch.tv/lacy/clip/TacitRepleteCucumberShazBotstix-pnvBDqKJOqK70wJY | phone reaction, nothing clear
+2026-12-31 | https://www.twitch.tv/marlon/clip/LitigiousBoldKleeFeelsBadMan-t0YC02BK7hV_1ZIf | older basketball footage (2335/3000)
+2026-12-31 | https://www.twitch.tv/marlon/clip/InterestingEnchantingMinkGrammarKing-C0AsIytQA7UjhWIR | dark kitchen, nothing clear
+2026-12-31 | https://www.twitch.tv/marlon/clip/AbstruseRelentlessNostrilCharlietheUnicorn-R02TtyGyugOlSIVo | older basketball footage (2338/3000)
+2026-12-31 | https://www.twitch.tv/stableronaldo/clip/AggressiveSnappyHabaneroDogFace-YBCCBsd8MBX2EvNi | empty bed
+2026-12-31 | https://www.twitch.tv/stableronaldo/clip/ExpensiveTalentedCasetteTheThing-wrT9O1PtG7VlxS9_ | profanity subtitles
+2026-12-31 | https://www.twitch.tv/stableronaldo/clip/SourConfidentDugongNononoCat-8yLB6jwfhEG2ZIYl | same bed moment as a used clip
+2026-12-31 | https://www.twitch.tv/jasontheween/clip/SarcasticCoweringPepperMau5-8q9PpSxfWcwWQ9aX | gift unboxing, nothing clear
+2026-12-31 | https://www.twitch.tv/jasontheween/clip/SavoryDifficultCobraTTours-q2GRPB0t1X_bpf5- | street talk, nothing clear
+2026-12-31 | https://www.twitch.tv/jasontheween/clip/OnerousUnsightlyLlamaNotATK-5XrHdzjjtGxs6VG2 | street talk with strangers
+2026-12-31 | https://www.twitch.tv/silky/clip/WonderfulCorrectWasabiJKanStyle-MjXfNV4AxqmhBjcZ | room talk, censored profanity
+2026-12-31 | https://www.twitch.tv/lospollostv/clip/HumbleStupidArugulaVoHiYo-EKAtIOTrFQ7H1Noh | tied-up crocodile, animal harm
+2026-12-31 | https://www.twitch.tv/lospollostv/clip/RockyTenuousFennelPogChamp-okoqdiCnv3YY2Zgr | X browsing, KKK subtitle
+2026-12-31 | https://www.twitch.tv/joe_bartolozzi/clip/CoweringCalmSaladVoteYea-Zs4tBkACHCIjOb1z | watching Ron's stream
+2026-12-31 | https://www.twitch.tv/joe_bartolozzi/clip/TiredResourcefulMetalItsBoshyTime-66qHVanvf4udmQ1I | case-opening gambling site
+2026-12-31 | https://www.twitch.tv/joe_bartolozzi/clip/SparklyKawaiiPieDansGame-jdD2CdJNHJjQF5in | seated talk, censored profanity
+2026-12-31 | https://www.twitch.tv/2xrakai/clip/TenuousSmellyShallotLeeroyJenkins-hakr9kcklI5Iyq6b | seated talk, nothing clear
+2026-12-31 | https://www.twitch.tv/caseoh_/clip/IgnorantOnerousRaisinKreygasm-NOQbozPyozPmMytj | pause menu
+2026-12-31 | https://www.twitch.tv/caseoh_/clip/TemperedProudStarlingMikeHogu-ISUJOYE37Z5WRzCN | dark game
+2026-12-31 | https://www.twitch.tv/xqc/clip/CourageousSpicyPeppermintTinyFace-8p8FCuZosSfa2eST | drawing on screen, nothing clear
