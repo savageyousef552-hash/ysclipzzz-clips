@@ -6737,3 +6737,37 @@
 2026-12-30 | https://www.twitch.tv/caseoh_/clip/DeterminedFrozenMonitorFUNgineer-FsKAElGNvEyF73mk | dark seated talk
 2026-12-30 | https://www.twitch.tv/xqc/clip/DifficultTameWerewolfStoneLightning-OjNZBNNUrIT_xX4H | dark game, profanity in chat
 2026-12-30 | https://www.twitch.tv/agent00/clip/MoistCuteBananaMrDestructoid-UNNLd0_t7rdAqZKb | YouTube page with racist imagery
+2026-12-31 | https://www.twitch.tv/jynxzi/clip/QuaintTallMetalSMOrc-Xi9Oc_jeslC7anNm | chess, nothing clear without sound
+2026-12-31 | https://www.twitch.tv/jynxzi/clip/SpicyImpossibleNightingaleYee-txBPvzVBK9Eisnd4 | chess game review, nothing clear
+2026-12-31 | https://www.twitch.tv/jynxzi/clip/SullenImpossibleDiamondCurseLit-NHHmk7oPGI46Wrd3 | R6 round, unclear outcome, cam cut off
+2026-12-31 | https://www.twitch.tv/jynxzi/clip/CallousHorribleYogurtCharlieBitMe-EUXk4h8b32c18g3c | profanity subtitles, cam knocked to floor
+2026-12-31 | https://www.twitch.tv/jynxzi/clip/CleverNastyGrasshopperOhMyDog-gWkjNcewpac4yJfW | watching another stream (Ron)
+2026-12-31 | https://www.twitch.tv/jynxzi/clip/SteamyFaintPorpoiseJonCarnage-NwnMnztJa6xe47zu | chess and OBS screen, nothing clear
+2026-12-31 | https://www.twitch.tv/ishowspeed/clip/RamshackleBenevolentBulgogiYouDontSay-Td45l3j9Y6BYr11T | produced video
+2026-12-31 | https://www.twitch.tv/ishowspeed/clip/BoringSparklingQuailBrainSlug-UECkyECWHqWraONc | produced shoe promo
+2026-12-31 | https://www.twitch.tv/ishowspeed/clip/EasyElatedAubergineMVGame-U1wyN1w43bKppKva | produced video
+2026-12-31 | https://www.twitch.tv/ishowspeed/clip/AverageSourSwallowKappaPride-9Jt9ZG2iTa_M66rd | GTA gore/torture scene
+2026-12-31 | https://www.twitch.tv/ishowspeed/clip/DependableWimpyClintmullinsPipeHype-sCyjwyHQswMSMxk0 | produced shoe promo
+2026-12-31 | https://www.twitch.tv/kaicenat/clip/SecretiveNimbleTigerEleGiggle-bvnmqu45riQU6ysg | van talk, nothing clear
+2026-12-31 | https://www.twitch.tv/kaicenat/clip/StylishConcernedBeeKappa-xDAaTeD-PGPzlURt | van talk, censored subtitle
+2026-12-31 | https://www.twitch.tv/kaicenat/clip/DelightfulHungryYakNinjaGrumpy-E-akasDbpARtsYnz | seated talk at store, nothing clear
+2026-12-31 | https://www.twitch.tv/lacy/clip/CogentNaivePuddingBibleThump-RDLmaWAlg0IBz2DH | watching TikTok video, sensitive chat
+2026-12-31 | https://www.twitch.tv/lacy/clip/ArborealSpotlessLardDAESuppy-Uhyt-OF3N54yZW1j | phone talk, nothing clear
+2026-12-31 | https://www.twitch.tv/lacy/clip/BovineBashfulHeronStrawBeary-2OF5GvS-rV2z4Fn_ | seated talk
+2026-12-31 | https://www.twitch.tv/lacy/clip/CoyElegantDunlinLitty-M4G_c5Uzt7uvX2Vu | seated talk
+2026-12-31 | https://www.twitch.tv/marlon/clip/CalmViscousCrowBrokeBack-37rSLTOHDnYUxvey | dark talk and Spotify screen
+2026-12-31 | https://www.twitch.tv/marlon/clip/TenaciousFurtiveBasenjiShazBotstix-vW35-Idnepxh9RjC | preflight checklist, nothing clear
+2026-12-31 | https://www.twitch.tv/stableronaldo/clip/SavoryAbstemiousWheelNomNom-hH40IrDgxWr0FWds | white room, nothing visible
+2026-12-31 | https://www.twitch.tv/stableronaldo/clip/SingleVibrantBorkKeepo-6JT_nO4rgUm2gzAJ | white room sleeping
+2026-12-31 | https://www.twitch.tv/stableronaldo/clip/SingleRoundMagpieMrDestructoid-MX67YasLwFZFdbic | white room talk
+2026-12-31 | https://www.twitch.tv/stableronaldo/clip/BadSmilingShrimpPraiseIt-ysiJ-5mY5Kmvd6dd | white room walking
+2026-12-31 | https://www.twitch.tv/jasontheween/clip/BloodyConsiderateGaurWholeWheat-fCqrA6dTDoZIezww | car talk, profanity subtitle
+2026-12-31 | https://www.twitch.tv/jasontheween/clip/CourageousSweetPastaUnSane-o1PFft8p5ecmMLKd | bakery purchase, nothing clear
+2026-12-31 | https://www.twitch.tv/jasontheween/clip/PolishedSolidGaurHassaanChop-C6HJMCYFo-f8xFe2 | car talk
+2026-12-31 | https://www.twitch.tv/silky/clip/PeppyAbstruseSageBrainSlug-77LkmoGx6bsNQLhn | seated talk, edgy chat
+2026-12-31 | https://www.twitch.tv/silky/clip/DiligentRichFrogNerfRedBlaster-taY0PX0jh_KknN-D | slur in chat, unclear reaction
+2026-12-31 | https://www.twitch.tv/lospollostv/clip/VenomousRichPuffinThisIsSparta-WsCuoPBrUQP3gLXz | dark seated talk
+2026-12-31 | https://www.twitch.tv/lospollostv/clip/ShortSoftCodImGlitch-JiIv_x-umPCD3MwC | dark seated talk, censored subtitle
+2026-12-31 | https://www.twitch.tv/lospollostv/clip/GoldenStupidPotatoFeelsBadMan-0AMlrPed4WxZ-1dZ | watching Ron stream
+2026-12-31 | https://www.twitch.tv/joe_bartolozzi/clip/SpoopyPeppyMangoNinjaGrumpy-ZxS6VrIKFIvzzzjp | seated politics talk
+2026-12-31 | https://www.twitch.tv/joe_bartolozzi/clip/CrowdedDrabDaikonShazBotstix-OxsuxyTcKloYdV_r | case opening gambling sim
